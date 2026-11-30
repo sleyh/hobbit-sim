@@ -108,6 +108,7 @@ jobs:
       - name: Build report
         run: |
           ls parts/*.json >/dev/null 2>&1 || { echo "no results"; exit 1; }
+          git pull --rebase || true
           python3 scripts/report.py parts results
       - name: Commit results
         run: |

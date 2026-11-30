@@ -1,0 +1,30 @@
+name: Rebuild report from a run
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Run id whose result artifacts to merge
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: result-*
+          path: parts
+          merge-multiple: true
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Build and commit
+        run: |
+          git config user.name "hobbit-sim bot"
+          git config user.email "actions@users.noreply.github.com"
+          python3 scripts/report.py parts results
+          git add results
+          git commit -m "Simulation results (rebuilt from run ${{ inputs.run_id }})" || exit 0
+          git push
