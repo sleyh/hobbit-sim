@@ -1,0 +1,25 @@
+{"X GC2c":[
+ {"name":"R1 Gob Gandalf-Raider","cut":{"Misty Mountains Raider":1},"add":{"Gandalf, Goblins' Bane|HOB":1}},
+ {"name":"R2 Gob Gandalf-Gloin","cut":{"Glóin the Mighty":1},"add":{"Gandalf, Goblins' Bane|HOB":1}},
+ {"name":"R3 Gob Gandalf-Sackville","cut":{"The Sackville-Bagginses":1},"add":{"Gandalf, Goblins' Bane|HOB":1}},
+ {"name":"R4 Gob BolgsCo2-Gloin","cut":{"Glóin the Mighty":1},"add":{"Bolg's Company|HOB":1}},
+ {"name":"R5 Gob WickedWorm-Sackville","cut":{"The Sackville-Bagginses":1},"add":{"Smaug, Wicked Worm|HOB":1}}],
+ "X P5c":[
+ {"name":"R6 Dw Gandalf-Smith","cut":{"Iron Hills Blacksmith":1},"add":{"Gandalf, Goblins' Bane|HOB":1}},
+ {"name":"R7 Dw Kili2-Smith","cut":{"Iron Hills Blacksmith":1},"add":{"Kíli the Resourceful|HOB":1}},
+ {"name":"R8 Dw Settle-Smith","cut":{"Iron Hills Blacksmith":1},"add":{"Settle the Wreckage|HOB":1}},
+ {"name":"R9 Dw Eagles-Smith","cut":{"Iron Hills Blacksmith":1},"add":{"The Eagles Are Coming!|HOB":1}},
+ {"name":"R10 Dw Gambit-Smith","cut":{"Iron Hills Blacksmith":1},"add":{"Bilbo's Gambit|HOB":1}}],
+ "X Y2d":[
+ {"name":"R11 Wo Head4-Howl","cut":{"Reverent Howl":1},"add":{"Head of the Hunt|HOB":1}},
+ {"name":"R12 Wo Bejeweled3-Howl","cut":{"Reverent Howl":1},"add":{"Bejeweled Warg|HOB":1}}],
+ "X HDc":[
+ {"name":"R13 Hu BardsCo4-Boat","cut":{"Great Gilded Boat":1},"add":{"Bard's Company|HOB":1}},
+ {"name":"R14 Hu Settle-Plunder","cut":{"Plunder the Trollshaws":1},"add":{"Settle the Wreckage|HOB":1}},
+ {"name":"R15 Hu Eagles-Plunder","cut":{"Plunder the Trollshaws":1},"add":{"The Eagles Are Coming!|HOB":1}},
+ {"name":"R16 Hu Roll-Plunder","cut":{"Plunder the Trollshaws":1},"add":{"Roll-Roll-Roll-Roll|HOB":1}},
+ {"name":"R17 Hu Gambit-Plunder","cut":{"Plunder the Trollshaws":1},"add":{"Bilbo's Gambit|HOB":1}}],
+ "X EMb":[
+ {"name":"R18 El Keepers2-Pathmaker","cut":{"Mirkwood Pathmaker":1},"add":{"Cantankerous Keepers|HOB":1}},
+ {"name":"R19 El Roll-Grasp","cut":{"Enchanted River's Grasp":1},"add":{"Roll-Roll-Roll-Roll|HOB":1}},
+ {"name":"R20 El Passage2-Forest","cut":{"Forest":1},"add":{"Elven Passage|HOB":1}}]}
