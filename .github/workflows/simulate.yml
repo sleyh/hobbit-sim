@@ -15,6 +15,7 @@ on:
 
 permissions:
   contents: write
+  actions: read
 
 jobs:
   build-forge:
@@ -100,11 +101,15 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: result-*
-          path: parts
-          merge-multiple: true
+      - name: Download every result artifact (all pages)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p parts
+          gh api --paginate "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.name | startswith("result-")) | .name' > names.txt
+          while read -r n; do gh run download "${{ github.run_id }}" -R "${{ github.repository }}" -n "$n" -D parts; done < names.txt
+          ls parts | wc -l
       - name: Build report
         run: |
           ls parts/*.json >/dev/null 2>&1 || { echo "no results"; exit 1; }

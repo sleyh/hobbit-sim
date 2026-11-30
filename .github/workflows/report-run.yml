@@ -13,76 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-[a-m]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-[n-w]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-[a-o]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-[p-u]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-v1*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-v2*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-v3*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-v[4-9]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-x-[w-z]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: 'result-[y-z]*'
-          path: parts
-          merge-multiple: true
-          run-id: ${{ inputs.run_id }}
-          github-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Download every result artifact (all pages)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p parts
+          gh api --paginate "repos/${{ github.repository }}/actions/runs/${{ inputs.run_id }}/artifacts?per_page=100" \
+            --jq '.artifacts[] | select(.name | startswith("result-")) | .name' > names.txt
+          wc -l names.txt
+          while read -r n; do gh run download "${{ inputs.run_id }}" -R "${{ github.repository }}" -n "$n" -D parts; done < names.txt
+          ls parts | wc -l
       - name: Build and commit
         run: |
           git config user.name "hobbit-sim bot"
@@ -90,4 +30,5 @@ jobs:
           python3 scripts/report.py parts results
           git add results
           git commit -m "Simulation results (rebuilt from run ${{ inputs.run_id }})" || exit 0
+          git pull --rebase
           git push
