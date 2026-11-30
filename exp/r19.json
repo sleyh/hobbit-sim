@@ -1,0 +1,9 @@
+{"X P5g":[
+ {"name":"W1 Dw EowynLady","cut":{"Iron Hills Blacksmith":1},"add":{"Éowyn, Lady of Rohan":1}},
+ {"name":"W2 Dw StingGD","cut":{"Dwarven Mattock":1},"add":{"Sting, the Glinting Dagger":1}}],
+ "X GC2g":[
+ {"name":"W3 Gob BattleScarred","cut":{"Dreaded Bat-Cloud":1},"add":{"Battle-Scarred Goblin":1}},
+ {"name":"W4 Gob 2BattleScarred","cut":{"Dreaded Bat-Cloud":2},"add":{"Battle-Scarred Goblin":2}}],
+ "X EMg":[
+ {"name":"W5 El Haldir","cut":{"Mirkwood Pathmaker":1},"add":{"Haldir, Lórien Lieutenant|LTC":1}},
+ {"name":"W6 El Haldir+Ambush","cut":{"Mirkwood Pathmaker":1,"Enchanted River's Grasp":1},"add":{"Haldir, Lórien Lieutenant|LTC":1,"Galadhrim Ambush|LTC":1}}]}
