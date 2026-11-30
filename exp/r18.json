@@ -1,0 +1,38 @@
+{"X P5d":[
+ {"name":"V1 Dw EowynLady","cut":{"Iron Hills Blacksmith":1},"add":{"Éowyn, Lady of Rohan":1}},
+ {"name":"V2 Dw Eomer","cut":{"Iron Hills Blacksmith":1},"add":{"Éomer, Marshal of Rohan":1}},
+ {"name":"V3 Dw Theoden","cut":{"Iron Hills Blacksmith":1},"add":{"Théoden, King of Rohan":1}},
+ {"name":"V4 Dw Merry","cut":{"Iron Hills Blacksmith":1},"add":{"Merry, Esquire of Rohan":1}},
+ {"name":"V5 Dw Samwise","cut":{"Iron Hills Blacksmith":1},"add":{"Samwise the Stouthearted":1}},
+ {"name":"V6 Dw GimliCK","cut":{"Iron Hills Blacksmith":1},"add":{"Gimli, Counter of Kills":1}},
+ {"name":"V7 Dw Frodo","cut":{"Iron Hills Blacksmith":1},"add":{"Frodo, Determined Hero":1}}],
+ "X R12e":[
+ {"name":"V8 Wo 2Nazgul","cut":{"Reverent Howl":1,"Large Bear":1},"add":{"Nazgûl":2}},
+ {"name":"V9 Wo EntsFury","cut":{"Large Bear":1},"add":{"Ent's Fury":1}},
+ {"name":"V10 Wo Gothmog","cut":{"The Master of Lake-town":1},"add":{"Gothmog, Morgul Lieutenant":1}},
+ {"name":"V11 Wo Smeagol","cut":{"Tom, Bert, and William":1},"add":{"Sméagol, Helpful Guide":1}},
+ {"name":"V12 Wo ShelobAmbush","cut":{"Reverent Howl":1},"add":{"Shelob's Ambush":1}},
+ {"name":"V13 Wo Radagast","cut":{"Tom, Bert, and William":1},"add":{"Radagast the Brown":1}}],
+ "X GC2e":[
+ {"name":"V14 Gob Ugluk","cut":{"Misty Mountains Raider":1},"add":{"Uglúk of the White Hand":1}},
+ {"name":"V15 Gob Fireleaper","cut":{"Glóin the Mighty":1},"add":{"Goblin Fireleaper":1}},
+ {"name":"V16 Gob Lash","cut":{"Dreaded Bat-Cloud":1},"add":{"Lash of the Balrog":1}},
+ {"name":"V17 Gob ClaimPrecious","cut":{"The Sackville-Bagginses":1},"add":{"Claim the Precious":1}},
+ {"name":"V18 Gob Shagrat","cut":{"Glóin the Mighty":1},"add":{"Shagrat, Loot Bearer":1}},
+ {"name":"V19 Gob Mauhur","cut":{"Misty Mountains Raider":1},"add":{"Mauhúr, Uruk-hai Captain":1}},
+ {"name":"V20 Gob BattleScarred","cut":{"Dreaded Bat-Cloud":1},"add":{"Battle-Scarred Goblin":1}}],
+ "X HDe":[
+ {"name":"V21 Hu Imrahil","cut":{"Great Gilded Boat":1},"add":{"Prince Imrahil the Fair":1}},
+ {"name":"V22 Hu EowynLady","cut":{"Plunder the Trollshaws":1},"add":{"Éowyn, Lady of Rohan":1}},
+ {"name":"V23 Hu Samwise","cut":{"Plunder the Trollshaws":1},"add":{"Samwise the Stouthearted":1}},
+ {"name":"V24 Hu Rangers","cut":{"Sound the Trumpets":1},"add":{"Rangers of Ithilien":1}},
+ {"name":"V25 Hu GandalfFriend","cut":{"Sound the Trumpets":1},"add":{"Gandalf, Friend of the Shire":1}},
+ {"name":"V26 Hu Knights","cut":{"Great Gilded Boat":1},"add":{"Knights of Dol Amroth":1}},
+ {"name":"V27 Hu FaramirSteward","cut":{"Confusticate and Bebother":1},"add":{"Faramir, Steward of Gondor|LTC":1}}],
+ "X EMb":[
+ {"name":"V28 El Haldir","cut":{"Mirkwood Pathmaker":1},"add":{"Haldir, Lórien Lieutenant|LTC":1}},
+ {"name":"V29 El LegolasCK","cut":{"Enchanted River's Grasp":1},"add":{"Legolas, Counter of Kills":1}},
+ {"name":"V30 El Elrond","cut":{"Silvan Reveler":1},"add":{"Elrond, Lord of Rivendell":1}},
+ {"name":"V31 El Celeborn","cut":{"Guardian of the Halls":1},"add":{"Celeborn the Wise":1}},
+ {"name":"V32 El Mariner","cut":{"Guardian of the Halls":1},"add":{"Elvish Mariner":1}},
+ {"name":"V33 El GaladhrimAmbush","cut":{"Enchanted River's Grasp":1},"add":{"Galadhrim Ambush|LTC":1}}]}
