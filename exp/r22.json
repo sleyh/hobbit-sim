@@ -1,0 +1,6 @@
+{"NOW Dwarves":[
+ {"name":"SC0 Dwarves now","cut":{},"add":{}},
+ {"name":"SC1 +Thorin King","cut":{"An Unexpected Party":1},"add":{"Thorin, King of Durin's Folk|HOC":1}},
+ {"name":"SC2 +Fili Kili","cut":{"Celebrate the Mountain-king":1},"add":{"Fíli and Kíli, Joyous|HOC":1}},
+ {"name":"SC3 +Ori Plates","cut":{"An Unexpected Party":1},"add":{"Ori, Plate Stacker|HOC":1}},
+ {"name":"SC4 +Thorin+FiliKili","cut":{"An Unexpected Party":1,"Celebrate the Mountain-king":1},"add":{"Thorin, King of Durin's Folk|HOC":1,"Fíli and Kíli, Joyous|HOC":1}}]}
