@@ -1,0 +1,17 @@
+{"CUR Humans":[
+ {"name":"N0 Humans now"},
+ {"name":"N1 Hum +Imrahil","cut":{"Patient Instructor":1},"add":{"Prince Imrahil the Fair|LTR":1}},
+ {"name":"N2 Hum +Bard King","cut":{"Great Gilded Boat":1},"add":{"Bard, King of Dale|HOB":1}},
+ {"name":"N3 Hum +Rangers","cut":{"Ravenhill Flock":1},"add":{"Rangers of Ithilien|LTR":1}},
+ {"name":"N4 Hum +Imrahil+Bard","cut":{"Patient Instructor":1,"Great Gilded Boat":1},"add":{"Prince Imrahil the Fair|LTR":1,"Bard, King of Dale|HOB":1}}],
+"CUR Elves":[
+ {"name":"N5 Elves now"},
+ {"name":"N6 Elf +Legolas","cut":{"Boughside Wanderers":1},"add":{"Legolas, Master Archer|LTR":1}},
+ {"name":"N7 Elf +Rangers","cut":{"Silvan Reveler":1},"add":{"Rangers of Ithilien|LTR":1}}],
+"CUR Wolves":[
+ {"name":"N8 Wolves now"},
+ {"name":"N9 Wolf +Sauron","cut":{"Old Fat Spider":1},"add":{"Sauron, the Necromancer|LTR":1}}],
+"CUR Goblins":[
+ {"name":"N10 Goblins now"},
+ {"name":"N11 Gob +Sauron","cut":{"Gollum the Abandoned":1},"add":{"Sauron, the Necromancer|LTR":1}},
+ {"name":"N12 Gob +Gollum PP","cut":{"Misty Mountains Raider":1},"add":{"Gollum, Patient Plotter|LTR":1}}]}
