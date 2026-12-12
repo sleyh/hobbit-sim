@@ -1,0 +1,16 @@
+{"CUR Dwarves":[
+ {"name":"C0 Dwarves now"},
+ {"name":"C1 Dw Fili to DainLord","cut":{"Fíli the Pathfinder":1},"add":{"Dáin, Lord of the Iron Hills|HOB":1}},
+ {"name":"C2 Dw Mountain to IronHills","cut":{"The Lonely Mountain":1},"add":{"Iron Hills|HOB":1}},
+ {"name":"C3 Dw Fili and Mountain","cut":{"Fíli the Pathfinder":1,"The Lonely Mountain":1},"add":{"Dáin, Lord of the Iron Hills|HOB":1,"Iron Hills|HOB":1}}],
+"CUR Humans":[
+ {"name":"C4 Humans now"},
+ {"name":"C5 Hu Eagles to Flock","cut":{"The Lord of the Eagles":1},"add":{"Ravenhill Flock|HOB":1}}],
+"CUR Elves":[
+ {"name":"C6 Elves now"},
+ {"name":"C7 El Radagast to Pathmaker","cut":{"Radagast of Rhosgobel":1},"add":{"Mirkwood Pathmaker|HOB":1}},
+ {"name":"C8 El Keepers to Galion","cut":{"Cantankerous Keepers":1},"add":{"Galion, Elvenking's Butler|HOB":1}},
+ {"name":"C9 El Radagast and Keepers","cut":{"Radagast of Rhosgobel":1,"Cantankerous Keepers":1},"add":{"Mirkwood Pathmaker|HOB":1,"Galion, Elvenking's Butler|HOB":1}}],
+"CUR Goblins":[
+ {"name":"C10 Goblins now"},
+ {"name":"C11 Go all three","cut":{"Glóin the Mighty":1,"Azog, Moria's Ruin":1,"Smite the Deathless":1},"add":{"The Great Goblin|HOB":1,"Bolg of the North|HOB":1,"Gnashing of Teeth|HOB":1}}]}
