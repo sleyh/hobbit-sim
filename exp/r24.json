@@ -1,0 +1,29 @@
+{"CUR Dwarves":[
+ {"name":"B0 Dwarves now"},
+ {"name":"B1 Dw Gloin to ThorinO","cut":{"Glóin the Mighty":1},"add":{"Thorin Oakenshield|HOB":1}},
+ {"name":"B2 Dw Fili to DainLord","cut":{"Fíli the Pathfinder":1},"add":{"Dáin, Lord of the Iron Hills|HOB":1}},
+ {"name":"B3 Dw DainCo to MistyCold","cut":{"Dáin's Company":1},"add":{"The Misty Mountains Cold|HOB":1}},
+ {"name":"B4 Dw Mountain to IronHills","cut":{"The Lonely Mountain":1},"add":{"Iron Hills|HOB":1}},
+ {"name":"B5 Dw all four","cut":{"Glóin the Mighty":1,"Fíli the Pathfinder":1,"Dáin's Company":1,"The Lonely Mountain":1},"add":{"Thorin Oakenshield|HOB":1,"Dáin, Lord of the Iron Hills|HOB":1,"The Misty Mountains Cold|HOB":1,"Iron Hills|HOB":1}}],
+"CUR Wolves":[
+ {"name":"B6 Wolves now"},
+ {"name":"B7 Wo Rampager to ChiefWarg","cut":{"Rhovanion Rampager":1},"add":{"The Chief Warg|HOB":1}},
+ {"name":"B8 Wo Head to LargeBear","cut":{"Head of the Hunt":1},"add":{"Large Bear|HOB":1}},
+ {"name":"B9 Wo both","cut":{"Rhovanion Rampager":1,"Head of the Hunt":1},"add":{"The Chief Warg|HOB":1,"Large Bear|HOB":1}}],
+"CUR Goblins":[
+ {"name":"B10 Goblins now"},
+ {"name":"B11 Go Gloin to GreatGob","cut":{"Glóin the Mighty":1},"add":{"The Great Goblin|HOB":1}},
+ {"name":"B12 Go Azog to Bolg","cut":{"Azog, Moria's Ruin":1},"add":{"Bolg of the North|HOB":1}},
+ {"name":"B13 Go Smite to Gnashing","cut":{"Smite the Deathless":1},"add":{"Gnashing of Teeth|HOB":1}},
+ {"name":"B14 Go all three","cut":{"Glóin the Mighty":1,"Azog, Moria's Ruin":1,"Smite the Deathless":1},"add":{"The Great Goblin|HOB":1,"Bolg of the North|HOB":1,"Gnashing of Teeth|HOB":1}}],
+"CUR Humans":[
+ {"name":"B15 Humans now"},
+ {"name":"B16 Hu Eagles to Flock","cut":{"The Lord of the Eagles":1},"add":{"Ravenhill Flock|HOB":1}},
+ {"name":"B17 Hu Queen to Trumpets","cut":{"The Queen of Dale":1},"add":{"Sound the Trumpets|HOB":1}},
+ {"name":"B18 Hu all+BardKing","cut":{"Great Gilded Boat":1,"The Lord of the Eagles":1,"The Queen of Dale":1},"add":{"Bard, King of Dale|HOB":1,"Ravenhill Flock|HOB":1,"Sound the Trumpets|HOB":1}}],
+"CUR Elves":[
+ {"name":"B19 Elves now"},
+ {"name":"B20 El Reveler to Weavemaster","cut":{"Silvan Reveler":1},"add":{"Woodland Weavemaster|HOB":1}},
+ {"name":"B21 El Keepers to Galion","cut":{"Cantankerous Keepers":1},"add":{"Galion, Elvenking's Butler|HOB":1}},
+ {"name":"B22 El Radagast to Pathmaker","cut":{"Radagast of Rhosgobel":1},"add":{"Mirkwood Pathmaker|HOB":1}},
+ {"name":"B23 El all three","cut":{"Silvan Reveler":1,"Cantankerous Keepers":1,"Radagast of Rhosgobel":1},"add":{"Woodland Weavemaster|HOB":1,"Galion, Elvenking's Butler|HOB":1,"Mirkwood Pathmaker|HOB":1}}]}
