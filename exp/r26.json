@@ -1,0 +1,158 @@
+{
+ "CUR Dwarves": [
+  {
+   "name": "D0 Dwarves now"
+  },
+  {
+   "name": "D1 Dw Fili to Eowyn",
+   "cut": {
+    "Fíli the Pathfinder": 1
+   },
+   "add": {
+    "Éowyn, Fearless Knight|LTR": 1
+   }
+  },
+  {
+   "name": "D2 Dw Fili to Merry",
+   "cut": {
+    "Fíli the Pathfinder": 1
+   },
+   "add": {
+    "Merry, Esquire of Rohan|LTR": 1
+   }
+  },
+  {
+   "name": "D3 Dw Gloin to Merry",
+   "cut": {
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Merry, Esquire of Rohan|LTR": 1
+   }
+  },
+  {
+   "name": "D4 Dw Eowyn and Merry",
+   "cut": {
+    "Fíli the Pathfinder": 1,
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Éowyn, Fearless Knight|LTR": 1,
+    "Merry, Esquire of Rohan|LTR": 1
+   }
+  }
+ ],
+ "CUR Goblins": [
+  {
+   "name": "D5 Goblins now FFF",
+   "cut": {
+    "Gollum the Abandoned": 1
+   },
+   "add": {
+    "Fear, Fire, Foes!|LTR": 1
+   }
+  },
+  {
+   "name": "D6 Go Gloin to Mazarbul",
+   "cut": {
+    "Gollum the Abandoned": 1,
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Fear, Fire, Foes!|LTR": 1,
+    "Book of Mazarbul|LTR": 1
+   }
+  },
+  {
+   "name": "D7 Go Azog to Grima",
+   "cut": {
+    "Gollum the Abandoned": 1,
+    "Azog, Moria's Ruin": 1
+   },
+   "add": {
+    "Fear, Fire, Foes!|LTR": 1,
+    "Gríma Wormtongue|LTR": 1
+   }
+  },
+  {
+   "name": "D8 Go Gloin to Firebrand",
+   "cut": {
+    "Gollum the Abandoned": 1,
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Fear, Fire, Foes!|LTR": 1,
+    "Ranger's Firebrand|LTR": 1
+   }
+  }
+ ],
+ "CUR Wolves": [
+  {
+   "name": "D9 Wolves now"
+  },
+  {
+   "name": "D10 Wo Rampager to RiseWK",
+   "cut": {
+    "Rhovanion Rampager": 1
+   },
+   "add": {
+    "Rise of the Witch-king|LTR": 1
+   }
+  },
+  {
+   "name": "D11 Wo Rampager to Smeagol",
+   "cut": {
+    "Rhovanion Rampager": 1
+   },
+   "add": {
+    "Sméagol, Helpful Guide|LTR": 1
+   }
+  }
+ ],
+ "CUR Humans": [
+  {
+   "name": "D12 Humans now"
+  },
+  {
+   "name": "D13 Hu Boat to Scolding",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Stern Scolding|LTR": 1
+   }
+  },
+  {
+   "name": "D14 Hu Boat to Samwise",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Samwise the Stouthearted|LTR": 1
+   }
+  }
+ ],
+ "CUR Elves": [
+  {
+   "name": "D15 Elves now"
+  },
+  {
+   "name": "D16 El Keepers to Scolding",
+   "cut": {
+    "Cantankerous Keepers": 1
+   },
+   "add": {
+    "Stern Scolding|LTR": 1
+   }
+  },
+  {
+   "name": "D17 El Keepers to Gift",
+   "cut": {
+    "Cantankerous Keepers": 1
+   },
+   "add": {
+    "Gift of Strands|LTR": 1
+   }
+  }
+ ]
+}
