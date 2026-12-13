@@ -1,0 +1,106 @@
+{
+ "CUR Goblins": [
+  {
+   "name": "Y0 Goblins now"
+  },
+  {
+   "name": "Y1 Go Bolg to Grima",
+   "cut": {
+    "Bolg of the North": 1
+   },
+   "add": {
+    "Gríma Wormtongue|LTR": 1
+   }
+  },
+  {
+   "name": "Y2 Go GreatGob to Grima",
+   "cut": {
+    "The Great Goblin": 1
+   },
+   "add": {
+    "Gríma Wormtongue|LTR": 1
+   }
+  },
+  {
+   "name": "Y3 Go Raider to Grima",
+   "cut": {
+    "Misty Mountains Raider": 1
+   },
+   "add": {
+    "Gríma Wormtongue|LTR": 1
+   }
+  },
+  {
+   "name": "Y4 Go Grima and Mazarbul",
+   "cut": {
+    "Bolg of the North": 1,
+    "The Great Goblin": 1
+   },
+   "add": {
+    "Gríma Wormtongue|LTR": 1,
+    "Book of Mazarbul|LTR": 1
+   }
+  }
+ ],
+ "CUR Dwarves": [
+  {
+   "name": "Z0 Dwarves now"
+  },
+  {
+   "name": "Z1 Dw Fili to Rising",
+   "cut": {
+    "Fíli the Pathfinder": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  },
+  {
+   "name": "Z2 Dw Fili to Eowyn",
+   "cut": {
+    "Fíli the Pathfinder": 1
+   },
+   "add": {
+    "Éowyn, Fearless Knight|LTR": 1
+   }
+  },
+  {
+   "name": "Z3 Dw Fili to Merry",
+   "cut": {
+    "Fíli the Pathfinder": 1
+   },
+   "add": {
+    "Merry, Esquire of Rohan|LTR": 1
+   }
+  },
+  {
+   "name": "Z4 Dw Gloin to Eowyn",
+   "cut": {
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Éowyn, Fearless Knight|LTR": 1
+   }
+  },
+  {
+   "name": "Z5 Dw Gloin to Merry",
+   "cut": {
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Merry, Esquire of Rohan|LTR": 1
+   }
+  },
+  {
+   "name": "Z6 Dw Rising and Eowyn",
+   "cut": {
+    "Fíli the Pathfinder": 1,
+    "Glóin the Mighty": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1,
+    "Éowyn, Fearless Knight|LTR": 1
+   }
+  }
+ ]
+}
