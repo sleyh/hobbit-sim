@@ -1,0 +1,52 @@
+{
+ "CUR Dwarves": [
+  {
+   "name": "Q0 Dwarves now"
+  },
+  {
+   "name": "Q1 Dw Gandalf to Rising",
+   "cut": {
+    "Gandalf, Spark Starter": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  },
+  {
+   "name": "Q2 Dw MistyCold to Rising",
+   "cut": {
+    "The Misty Mountains Cold": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  },
+  {
+   "name": "Q3 Dw Pinecone to Rising",
+   "cut": {
+    "Pinecone Strike": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  },
+  {
+   "name": "Q4 Dw BurnBurn to Rising",
+   "cut": {
+    "Burn, Burn, Tree and Fern": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  },
+  {
+   "name": "Q5 Dw Kili to Rising",
+   "cut": {
+    "Kíli the Resourceful": 1
+   },
+   "add": {
+    "Rising of the Day|LTR": 1
+   }
+  }
+ ]
+}
