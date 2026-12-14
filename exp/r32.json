@@ -1,0 +1,138 @@
+{
+ "CUR Humans": [
+  {
+   "name": "H0 Humans now"
+  },
+  {
+   "name": "H1 Hu Queen to Bard",
+   "cut": {
+    "The Queen of Dale": 1
+   },
+   "add": {
+    "Bard the Bowman|HOB": 1
+   }
+  },
+  {
+   "name": "H2 Hu Queen to Mariners",
+   "cut": {
+    "The Queen of Dale": 1
+   },
+   "add": {
+    "Lake-town Mariners|HOB": 1
+   }
+  },
+  {
+   "name": "H3 Hu Queen to Eagle",
+   "cut": {
+    "The Queen of Dale": 1
+   },
+   "add": {
+    "Eagle of the Great Shelf|HOB": 1
+   }
+  },
+  {
+   "name": "H4 Hu Boat to Bard",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Bard the Bowman|HOB": 1
+   }
+  },
+  {
+   "name": "H5 Hu Boat to Mariners",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Lake-town Mariners|HOB": 1
+   }
+  },
+  {
+   "name": "H6 Hu Boat to Toymaker",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Lake-town Toymaker|HOB": 1
+   }
+  }
+ ],
+ "CUR Elves": [
+  {
+   "name": "E0 Elves now"
+  },
+  {
+   "name": "E1 El Reveler to Weavemaster",
+   "cut": {
+    "Silvan Reveler": 1
+   },
+   "add": {
+    "Woodland Weavemaster|HOB": 1
+   }
+  },
+  {
+   "name": "E2 El Reveler to Galion",
+   "cut": {
+    "Silvan Reveler": 1
+   },
+   "add": {
+    "Galion, Elvenking's Butler|HOB": 1
+   }
+  },
+  {
+   "name": "E3 El Company to Thranduil",
+   "cut": {
+    "Thranduil's Company": 1
+   },
+   "add": {
+    "Thranduil, Sindarin Liege|HOB": 1
+   }
+  },
+  {
+   "name": "E4 El Company to OldFatSpider",
+   "cut": {
+    "Thranduil's Company": 1
+   },
+   "add": {
+    "Old Fat Spider|HOB": 1
+   }
+  },
+  {
+   "name": "E5 El Beorn to BigBear",
+   "cut": {
+    "Beorn the Fierce": 1
+   },
+   "add": {
+    "Gigantic Big Bear|HOB": 1
+   }
+  },
+  {
+   "name": "E6 El Beorn to Valley",
+   "cut": {
+    "Beorn the Fierce": 1
+   },
+   "add": {
+    "Down in the Valley|HOB": 1
+   }
+  },
+  {
+   "name": "E7 El Keepers to TrollNeg",
+   "cut": {
+    "Cantankerous Keepers": 1
+   },
+   "add": {
+    "Troll Negotiations|HOB": 1
+   }
+  },
+  {
+   "name": "E8 El Keepers to Pathmaker",
+   "cut": {
+    "Cantankerous Keepers": 1
+   },
+   "add": {
+    "Mirkwood Pathmaker|HOB": 1
+   }
+  }
+ ]
+}
