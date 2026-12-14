@@ -1,0 +1,79 @@
+{
+ "CUR Humans": [
+  {
+   "name": "P0 Humans now"
+  },
+  {
+   "name": "P1 Hu Queen to Eagle",
+   "cut": {
+    "The Queen of Dale": 1
+   },
+   "add": {
+    "Eagle of the Great Shelf|HOB": 1
+   }
+  },
+  {
+   "name": "P2 Hu Queen to Bard",
+   "cut": {
+    "The Queen of Dale": 1
+   },
+   "add": {
+    "Bard the Bowman|HOB": 1
+   }
+  },
+  {
+   "name": "P3 Hu Boat to Mariners",
+   "cut": {
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Lake-town Mariners|HOB": 1
+   }
+  },
+  {
+   "name": "P4 Hu Eagle and Mariners",
+   "cut": {
+    "The Queen of Dale": 1,
+    "Great Gilded Boat": 1
+   },
+   "add": {
+    "Eagle of the Great Shelf|HOB": 1,
+    "Lake-town Mariners|HOB": 1
+   }
+  }
+ ],
+ "CUR Elves": [
+  {
+   "name": "P5 Elves now"
+  },
+  {
+   "name": "P6 El Reveler to Weavemaster",
+   "cut": {
+    "Silvan Reveler": 1
+   },
+   "add": {
+    "Woodland Weavemaster|HOB": 1
+   }
+  },
+  {
+   "name": "P7 El Company to Thranduil",
+   "cut": {
+    "Thranduil's Company": 1
+   },
+   "add": {
+    "Thranduil, Sindarin Liege|HOB": 1
+   }
+  },
+  {
+   "name": "P8 El Weavemaster and Thranduil",
+   "cut": {
+    "Silvan Reveler": 1,
+    "Thranduil's Company": 1
+   },
+   "add": {
+    "Woodland Weavemaster|HOB": 1,
+    "Thranduil, Sindarin Liege|HOB": 1
+   }
+  }
+ ]
+}
