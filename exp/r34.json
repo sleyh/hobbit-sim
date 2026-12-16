@@ -1,0 +1,26 @@
+{
+ "CUR Dwarves": [
+  {"name": "Q0 Dwarves now"},
+  {"name": "Q1 Dw Pinecone to Erode", "cut": {"Pinecone Strike": 1}, "add": {"Erode|SOS": 1}},
+  {"name": "Q2 Dw Pinecone to Crib Swap", "cut": {"Pinecone Strike": 1}, "add": {"Crib Swap|ECL": 1}},
+  {"name": "Q3 Dw Pinecone to Tweeze", "cut": {"Pinecone Strike": 1}, "add": {"Tweeze|ECL": 1}},
+  {"name": "Q4 Dw Queen to Catharsis", "cut": {"The Queen of Dale": 1}, "add": {"Catharsis|ECL": 1}}
+ ],
+ "CUR Goblins": [
+  {"name": "Q5 Goblins now"},
+  {"name": "Q6 Go Rage to Nameless Inversion", "cut": {"Rage into the Valley": 1}, "add": {"Nameless Inversion|ECL": 1}},
+  {"name": "Q7 Go Rage to Tweeze", "cut": {"Rage into the Valley": 1}, "add": {"Tweeze|ECL": 1}},
+  {"name": "Q8 Go Bat-Cloud to Gutsplitter Gang", "cut": {"Dreaded Bat-Cloud": 1}, "add": {"Gutsplitter Gang|ECL": 1}},
+  {"name": "Q9 Go Rage to Collective Inferno", "cut": {"Rage into the Valley": 1}, "add": {"Collective Inferno|ECL": 1}}
+ ],
+ "CUR Wolves": [
+  {"name": "Q10 Wolves now"},
+  {"name": "Q11 Wo Quarrel to Nameless Inversion", "cut": {"Quarrel": 1}, "add": {"Nameless Inversion|ECL": 1}},
+  {"name": "Q12 Wo Spider to Cauldron", "cut": {"Old Fat Spider": 1}, "add": {"Cauldron of Essence|SOS": 1}}
+ ],
+ "CUR Humans": [
+  {"name": "Q13 Humans now"},
+  {"name": "Q14 Hu Partings to Erode", "cut": {"Uneasy Partings": 1}, "add": {"Erode|SOS": 1}},
+  {"name": "Q15 Hu Partings to Crib Swap", "cut": {"Uneasy Partings": 1}, "add": {"Crib Swap|ECL": 1}}
+ ]
+}
