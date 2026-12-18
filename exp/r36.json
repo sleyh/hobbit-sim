@@ -1,0 +1,14 @@
+{
+ "AV Allies GW": [
+  {"name": "A0 Allies now"},
+  {"name": "A1 Allies Sandbenders Storm", "cut": {"Earth Kingdom Protectors": 1, "Master Piandao": 1}, "add": {"Sandbenders' Storm|TLA": 2}},
+  {"name": "A2 Allies Water Tribe Captain", "cut": {"Glider Kids": 2}, "add": {"Water Tribe Captain|TLA": 2}},
+  {"name": "A3 Allies Vinebender", "cut": {"Jeong Jeong's Deserters": 2}, "add": {"Foggy Swamp Vinebender|TLA": 2}},
+  {"name": "A4 Allies Walltop Sentries", "cut": {"Rebellious Captives": 2}, "add": {"Walltop Sentries|TLA": 2}},
+  {"name": "A5 Allies Southern Air Temple", "cut": {"Appa, Loyal Sky Bison": 1, "Earth Kingdom Protectors": 1}, "add": {"Southern Air Temple|TLA": 2}},
+  {"name": "A6 Allies Toph and Bumi", "cut": {"Momo, Playful Pet": 1, "Master Piandao": 1}, "add": {"Toph, the Blind Bandit|TLA": 1, "Bumi, King of Three Trials|TLA": 1}}
+ ],
+ "X U4 Clues creatures and Otter-Penguins": [
+  {"name": "U6 Clues combined", "cut": {"Boomerang Basics": 2, "Island": 1}, "add": {"Pirate Peddlers|TLA": 2, "Wolfbat|TLA": 1}}
+ ]
+}
