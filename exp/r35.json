@@ -1,0 +1,9 @@
+{
+ "AV Clues UB": [
+  {"name": "U1 Clues more creatures", "cut": {"Lost Days": 2, "Waterbending Lesson": 2, "It'll Quench Ya!": 1}, "add": {"Canyon Crawler|TLA": 3, "Raven Eagle|TLA": 1, "Wolfbat|TLA": 1}},
+  {"name": "U2 Clues creatures 23 lands", "cut": {"Lost Days": 2, "Waterbending Lesson": 2, "It'll Quench Ya!": 1, "Island": 1}, "add": {"Canyon Crawler|TLA": 3, "Raven Eagle|TLA": 1, "Wolfbat|TLA": 2}},
+  {"name": "U3 Clues creatures and Mai", "cut": {"Lost Days": 2, "Waterbending Lesson": 2, "It'll Quench Ya!": 1, "Forecasting Fortune Teller": 2}, "add": {"Canyon Crawler|TLA": 3, "Raven Eagle|TLA": 1, "Wolfbat|TLA": 1, "Mai, Scornful Striker|TLA": 2}},
+  {"name": "U4 Clues creatures and Otter-Penguins", "cut": {"Lost Days": 2, "Waterbending Lesson": 2, "It'll Quench Ya!": 1, "Callous Inspector": 2}, "add": {"Canyon Crawler|TLA": 3, "Raven Eagle|TLA": 1, "Wolfbat|TLA": 1, "Otter-Penguin|TLA": 2}},
+  {"name": "U5 Clues creatures no Boomerang", "cut": {"Lost Days": 2, "Waterbending Lesson": 2, "It'll Quench Ya!": 1, "Boomerang Basics": 2}, "add": {"Canyon Crawler|TLA": 3, "Raven Eagle|TLA": 1, "Wolfbat|TLA": 1, "Pirate Peddlers|TLA": 2}}
+ ]
+}
