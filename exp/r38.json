@@ -1,0 +1,19 @@
+{
+ "CUR Rabbits": [
+  {"name": "B0 Rabbits now"},
+  {"name": "B1 Rabbits commons pack", "cut": {"Spiritcall Enthusiast": 1, "Eager Glyphmage": 1, "Pileated Provisioner": 2, "Treeguard Duo": 2, "Seasoned Warrenguard": 2, "Serra Redeemer": 1, "Warren Elder": 1},
+   "add": {"Warren Warleader|BLB": 2, "Valley Questcaller|BLB": 2, "Head of the Homestead|BLB": 2, "Rabbit Response|BLB": 2, "Intrepid Rabbit|BLB": 2}},
+  {"name": "B2 Rabbits full pack", "cut": {"Spiritcall Enthusiast": 1, "Eager Glyphmage": 1, "Pileated Provisioner": 2, "Treeguard Duo": 2, "Seasoned Warrenguard": 2, "Serra Redeemer": 1, "Warren Elder": 2, "Rabid Bite": 2, "Banishing Light": 1, "Hop to It": 1},
+   "add": {"Warren Warleader|BLB": 2, "Valley Questcaller|BLB": 2, "Head of the Homestead|BLB": 2, "Rabbit Response|BLB": 2, "Intrepid Rabbit|BLB": 2, "Season of the Burrow|BLB": 1, "Beza, the Bounding Spring|BLB": 1, "Salvation Swan|BLB": 1, "For the Common Good|BLB": 1, "Tender Wildguide|BLB": 1}},
+  {"name": "B3 Rabbits rares only", "cut": {"Rabid Bite": 2, "Warren Elder": 1, "Banishing Light": 1, "Hop to It": 1},
+   "add": {"Season of the Burrow|BLB": 1, "Beza, the Bounding Spring|BLB": 1, "Salvation Swan|BLB": 1, "For the Common Good|BLB": 1, "Tender Wildguide|BLB": 1}}
+ ],
+ "CUR Otters": [
+  {"name": "T0 Otters now"},
+  {"name": "T1 Otters commons pack", "cut": {"Barkform Harvester": 3, "Junkblade Bruiser": 2, "Essence Scatter": 2, "Charmed Sleep": 1, "Visionary's Dance": 1, "Quick Study": 1, "Heated Argument": 1},
+   "add": {"Stormcatch Mentor|BLB": 2, "Coruscation Mage|BLB": 2, "Kitsa, Otterball Elite|BLB": 1, "Eddymurk Crab|BLB": 1, "Emberheart Challenger|BLB": 1, "Otterball Antics|BLB": 2, "Long River's Pull|BLB": 2}},
+  {"name": "T2 Otters full pack", "cut": {"Barkform Harvester": 3, "Junkblade Bruiser": 2, "Essence Scatter": 2, "Charmed Sleep": 1, "Visionary's Dance": 1, "Quick Study": 1, "Heated Argument": 1, "Tempest Angler": 1, "Flame Lash": 1},
+   "add": {"Stormcatch Mentor|BLB": 2, "Coruscation Mage|BLB": 2, "Kitsa, Otterball Elite|BLB": 1, "Eddymurk Crab|BLB": 1, "Emberheart Challenger|BLB": 1, "Otterball Antics|BLB": 2, "Long River's Pull|BLB": 2, "Valley Floodcaller|BLB": 1, "Stormsplitter|BLB": 1}},
+  {"name": "T3 Otters rares only", "cut": {"Tempest Angler": 1, "Flame Lash": 1, "Barkform Harvester": 2, "Junkblade Bruiser": 1}, "add": {"Valley Floodcaller|BLB": 1, "Stormsplitter|BLB": 1, "Kitsa, Otterball Elite|BLB": 1, "Emberheart Challenger|BLB": 1, "Coruscation Mage|BLB": 1}}
+ ]
+}
