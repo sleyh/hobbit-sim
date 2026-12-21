@@ -1,0 +1,8 @@
+{"CUR Dwarves":[
+ {"name":"DW Lords","cut":{"Dwarven Mattock":2,"Rising of the Day":1},"add":{"Depala, Pilot Exemplar|KLD":2,"Thorin, King of Durin's Folk|HOC":1}},
+ {"name":"DW Wardens","cut":{"Flowering of the White Tree":2,"The Misty Mountains Cold":1},"add":{"Fairgrounds Warden|KLD":2,"White Auracite|FIN":1}},
+ {"name":"DW Bodies","cut":{"Dwarven Mattock":2,"Pinecone Strike":1},"add":{"Gallant Pie-Wielder|WOE":2,"Fíli and Kíli, Joyous|HOC":1}},
+ {"name":"DW Gear","cut":{"Dwarven Mattock":2,"Rising of the Day":1,"Gandalf, Spark Starter":1},"add":{"Goldvein Pick|KHM":2,"Lorehold Charm|SOS":1,"Overwhelming Victory|TLE":1}},
+ {"name":"DW Gloin","cut":{"Flowering of the White Tree":2,"Rising of the Day":1,"The Misty Mountains Cold":1},"add":{"Glóin, Dwarf Emissary|LTC":2,"Visionary Augmenter|KLD":2}},
+ {"name":"DW Stone","cut":{"Flowering of the White Tree":2},"add":{"Stone by Sunlight|HOB":2}}
+]}
