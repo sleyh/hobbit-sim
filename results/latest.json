@@ -1,6 +1,2268 @@
 {
- "updated": "2026-12-21 21:12 UTC",
+ "updated": "2026-12-21 23:19 UTC",
  "matchups": [
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT Beatstick": 10,
+    "CUR Allies": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4448,
+    2881,
+    2466,
+    1666,
+    3602,
+    3145,
+    1091,
+    3226,
+    3474,
+    947,
+    923,
+    764,
+    3857,
+    1233,
+    888,
+    1057
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT Beatstick": 9,
+    "CUR Dwarves": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3697,
+    3221,
+    2485,
+    3359,
+    4125,
+    888,
+    785,
+    1499,
+    928,
+    1165,
+    832,
+    1213,
+    674,
+    1127,
+    808,
+    3307
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT Beatstick": 11,
+    "CUR Elves": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5315,
+    4852,
+    2911,
+    1870,
+    2318,
+    4768,
+    1296,
+    1369,
+    2271,
+    710,
+    1781,
+    692,
+    2775,
+    2278,
+    1178,
+    1667
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT Beatstick": 11,
+    "CUR Goblins": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4479,
+    1813,
+    3176,
+    2361,
+    1922,
+    1788,
+    2371,
+    2702,
+    1710,
+    1615,
+    1723,
+    1180,
+    1766,
+    1123,
+    1315,
+    1007
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT Beatstick": 10,
+    "CUR Humans": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3206,
+    3065,
+    1605,
+    3726,
+    2025,
+    966,
+    1199,
+    1301,
+    1515,
+    2059,
+    1503,
+    754,
+    2061,
+    1620,
+    1315,
+    2152
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT Beatstick": 12,
+    "CUR Otters": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3555,
+    5015,
+    2656,
+    2169,
+    1142,
+    875,
+    2004,
+    1800,
+    1315,
+    1551,
+    1454,
+    2689,
+    1892,
+    2041,
+    1156,
+    961
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT Beatstick": 12,
+    "CUR Rabbits": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4970,
+    921,
+    7341,
+    5617,
+    1389,
+    988,
+    984,
+    3063,
+    554,
+    369,
+    699,
+    1372,
+    2294,
+    633,
+    1818,
+    1564
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT Beatstick": 9,
+    "CUR Wolves": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2801,
+    1774,
+    1226,
+    1716,
+    1395,
+    594,
+    474,
+    1123,
+    983,
+    712,
+    1171,
+    808,
+    2539,
+    890,
+    4561,
+    40135
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT Beatstick": 12,
+    "Opp BG-B Aggro Pests": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7261,
+    1018,
+    1131,
+    1209,
+    981,
+    897,
+    1815,
+    734,
+    1058,
+    1406,
+    1055,
+    577,
+    1420,
+    659,
+    863,
+    1344
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT Beatstick": 13,
+    "Opp BR-B Goblin Burn": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4300,
+    2372,
+    2229,
+    2432,
+    1026,
+    1070,
+    1506,
+    1107,
+    837,
+    1833,
+    1471,
+    886,
+    1575,
+    846,
+    1353,
+    578
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT Beatstick": 13,
+    "Opp GW Go Big": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6548,
+    1011,
+    1324,
+    1141,
+    1637,
+    1154,
+    817,
+    1331,
+    789,
+    1109,
+    967,
+    1385,
+    1244,
+    774,
+    556,
+    662
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT Beatstick": 12,
+    "Opp RW Rohan Aggro": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2256,
+    2068,
+    758,
+    2155,
+    1901,
+    606,
+    1198,
+    1115,
+    651,
+    955,
+    789,
+    908,
+    1090,
+    1023,
+    1140,
+    753
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Beatstick",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT Beatstick": 12,
+    "Opp UB Ring Control": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    1799,
+    1501,
+    2403,
+    1055,
+    1321,
+    1191,
+    1674,
+    1598,
+    818,
+    1175,
+    647,
+    979,
+    653,
+    488,
+    545,
+    1490
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT FaceBreaker": 10,
+    "CUR Allies": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3765,
+    4201,
+    939,
+    1317,
+    3459,
+    2511,
+    3099,
+    1283,
+    923,
+    2935,
+    952,
+    3891,
+    3004,
+    1484,
+    1680,
+    4430
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT FaceBreaker": 5,
+    "CUR Dwarves": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3503,
+    4841,
+    3170,
+    1729,
+    730,
+    2672,
+    2284,
+    1405,
+    2745,
+    1399,
+    1419,
+    1857,
+    5018,
+    1008,
+    1327,
+    985
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT FaceBreaker": 12,
+    "CUR Elves": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2562,
+    1270,
+    1277,
+    3237,
+    1727,
+    2426,
+    957,
+    1777,
+    821,
+    526,
+    620,
+    1186,
+    878,
+    681,
+    948,
+    633
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT FaceBreaker": 7,
+    "CUR Goblins": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3394,
+    1366,
+    1036,
+    1464,
+    2558,
+    1188,
+    561,
+    2016,
+    731,
+    1317,
+    2268,
+    673,
+    1598,
+    1033,
+    800,
+    997
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT FaceBreaker": 12,
+    "CUR Humans": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4270,
+    2799,
+    1735,
+    1558,
+    1512,
+    2424,
+    2084,
+    1379,
+    1125,
+    1093,
+    1402,
+    1258,
+    1498,
+    2359,
+    652,
+    2219
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT FaceBreaker": 9,
+    "CUR Otters": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3253,
+    5527,
+    3219,
+    3859,
+    2451,
+    2971,
+    2006,
+    1000,
+    2751,
+    1108,
+    1331,
+    872,
+    1644,
+    3407,
+    1546,
+    3171
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT FaceBreaker": 10,
+    "CUR Rabbits": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3168,
+    5945,
+    1307,
+    1359,
+    1438,
+    1104,
+    822,
+    1842,
+    992,
+    1353,
+    843,
+    2180,
+    2038,
+    1445,
+    952,
+    787
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT FaceBreaker": 11,
+    "CUR Wolves": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3932,
+    1575,
+    2092,
+    1198,
+    878,
+    1591,
+    1721,
+    1612,
+    537,
+    1451,
+    1075,
+    2682,
+    2290,
+    1475,
+    1327,
+    678
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT FaceBreaker": 10,
+    "Opp BG-B Aggro Pests": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3430,
+    1367,
+    2623,
+    2501,
+    1634,
+    3110,
+    1969,
+    994,
+    1449,
+    3050,
+    1752,
+    947,
+    1918,
+    1697,
+    752,
+    909
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT FaceBreaker": 13,
+    "Opp BR-B Goblin Burn": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2503,
+    2164,
+    3634,
+    1167,
+    1138,
+    978,
+    1519,
+    1040,
+    362,
+    864,
+    1460,
+    711,
+    1135,
+    5054,
+    540,
+    964
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT FaceBreaker": 16,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2607,
+    1469,
+    1446,
+    925,
+    2235,
+    667,
+    894,
+    2851,
+    623,
+    1143,
+    1409,
+    708,
+    1624,
+    3946,
+    1382,
+    986
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT FaceBreaker": 15,
+    "Opp RW Rohan Aggro": 1
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4032,
+    2745,
+    1413,
+    2207,
+    1672,
+    1682,
+    1654,
+    899,
+    1257,
+    2247,
+    1287,
+    1061,
+    864,
+    1088,
+    652,
+    1155
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT FaceBreaker",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT FaceBreaker": 11,
+    "Opp UB Ring Control": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3394,
+    1504,
+    2335,
+    632,
+    714,
+    3150,
+    1231,
+    907,
+    1510,
+    1111,
+    706,
+    749,
+    1610,
+    849,
+    1019,
+    594
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT Gloin": 9,
+    "CUR Allies": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7499,
+    2243,
+    3652,
+    1217,
+    924,
+    2991,
+    3825,
+    1511,
+    1716,
+    1176,
+    1253,
+    3090,
+    2163,
+    794,
+    12981,
+    2152
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT Gloin": 10,
+    "CUR Dwarves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5547,
+    2502,
+    988,
+    923,
+    1257,
+    983,
+    1705,
+    1234,
+    530,
+    842,
+    841,
+    1230,
+    6712,
+    769,
+    580,
+    743
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT Gloin": 11,
+    "CUR Elves": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    10247,
+    1362,
+    1938,
+    1940,
+    1035,
+    1407,
+    969,
+    5302,
+    717,
+    482,
+    563,
+    2302,
+    513,
+    1019,
+    950,
+    956
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT Gloin": 13,
+    "CUR Goblins": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5019,
+    1746,
+    981,
+    1078,
+    1088,
+    1277,
+    1219,
+    953,
+    1549,
+    1238,
+    3666,
+    715,
+    753,
+    621,
+    703,
+    851
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT Gloin": 13,
+    "CUR Humans": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7095,
+    1322,
+    1592,
+    618,
+    1890,
+    1585,
+    1327,
+    554,
+    693,
+    1165,
+    878,
+    1612,
+    1278,
+    4381,
+    507,
+    1057
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT Gloin": 14,
+    "CUR Otters": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4566,
+    2536,
+    2060,
+    2110,
+    5597,
+    1514,
+    954,
+    1826,
+    1095,
+    922,
+    600,
+    513,
+    1639,
+    1102,
+    767,
+    701
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT Gloin": 7,
+    "CUR Rabbits": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3269,
+    1679,
+    5218,
+    1352,
+    1061,
+    4511,
+    3860,
+    1010,
+    983,
+    2367,
+    1140,
+    1390,
+    2938,
+    841,
+    1640,
+    1529
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT Gloin": 10,
+    "CUR Wolves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3466,
+    27465,
+    2081,
+    7012,
+    1875,
+    571,
+    2715,
+    533,
+    605,
+    2345,
+    1198,
+    18136,
+    2303,
+    1514,
+    10108,
+    10891
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT Gloin": 14,
+    "Opp BG-B Aggro Pests": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5024,
+    1866,
+    2027,
+    3505,
+    1675,
+    720,
+    2026,
+    11724,
+    1324,
+    1092,
+    717,
+    6931,
+    1631,
+    4376,
+    1540,
+    3520
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT Gloin": 13,
+    "Opp BR-B Goblin Burn": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4138,
+    1063,
+    8778,
+    1484,
+    2157,
+    3091,
+    1036,
+    2202,
+    1117,
+    1417,
+    1319,
+    1042,
+    1175,
+    1197,
+    1054,
+    1006
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT Gloin": 14,
+    "Opp GW Go Big": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2554,
+    1317,
+    1185,
+    904,
+    2494,
+    1228,
+    1897,
+    821,
+    1702,
+    954,
+    1980,
+    663,
+    550,
+    1006,
+    1699,
+    625
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT Gloin": 15,
+    "Opp RW Rohan Aggro": 1
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5538,
+    976,
+    860,
+    1609,
+    1577,
+    1619,
+    2650,
+    1999,
+    1013,
+    972,
+    965,
+    1293,
+    1164,
+    891,
+    892,
+    1136
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Gloin",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT Gloin": 11,
+    "Opp UB Ring Control": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3709,
+    3339,
+    1732,
+    1442,
+    1009,
+    1571,
+    797,
+    912,
+    800,
+    1126,
+    742,
+    745,
+    648,
+    1232,
+    699,
+    915
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT Talent": 9,
+    "CUR Allies": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4147,
+    1810,
+    3602,
+    1163,
+    1827,
+    2355,
+    1424,
+    1185,
+    1467,
+    1469,
+    1731,
+    1734,
+    773,
+    15099,
+    767,
+    611
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT Talent": 10,
+    "CUR Dwarves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4351,
+    4293,
+    1435,
+    1080,
+    1541,
+    1850,
+    1067,
+    2656,
+    1481,
+    9108,
+    903,
+    1871,
+    779,
+    2007,
+    2338,
+    1212
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT Talent": 6,
+    "CUR Elves": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2490,
+    2498,
+    1796,
+    1749,
+    1823,
+    1144,
+    2754,
+    603,
+    5742,
+    674,
+    469,
+    488,
+    622,
+    487,
+    1019,
+    883
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT Talent": 10,
+    "CUR Goblins": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4129,
+    2051,
+    1178,
+    3246,
+    1611,
+    1866,
+    993,
+    1365,
+    1063,
+    634,
+    1500,
+    1084,
+    911,
+    606,
+    1796,
+    1228
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT Talent": 11,
+    "CUR Humans": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2389,
+    2537,
+    1626,
+    3434,
+    1216,
+    2245,
+    2888,
+    12646,
+    1760,
+    714,
+    3371,
+    1554,
+    1251,
+    4388,
+    1287,
+    608
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT Talent": 11,
+    "CUR Otters": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3751,
+    1851,
+    3299,
+    941,
+    859,
+    1184,
+    708,
+    518,
+    1070,
+    1100,
+    814,
+    1959,
+    792,
+    774,
+    958,
+    486
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT Talent": 11,
+    "CUR Rabbits": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4555,
+    2456,
+    2727,
+    1185,
+    1935,
+    1864,
+    1336,
+    626,
+    768,
+    641,
+    724,
+    1609,
+    8835,
+    1360,
+    934,
+    862
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT Talent": 8,
+    "CUR Wolves": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7716,
+    4573,
+    12713,
+    4560,
+    1116,
+    1412,
+    956,
+    682,
+    780,
+    839,
+    1206,
+    2767,
+    1042,
+    923,
+    1026,
+    2023
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT Talent": 12,
+    "Opp BG-B Aggro Pests": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3211,
+    27405,
+    85252,
+    1288,
+    1051,
+    3553,
+    1502,
+    1301,
+    1414,
+    872,
+    722,
+    1482,
+    1723,
+    924,
+    819,
+    1194
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT Talent": 12,
+    "Opp BR-B Goblin Burn": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5315,
+    3177,
+    2423,
+    1231,
+    1119,
+    1650,
+    2423,
+    1530,
+    2350,
+    2225,
+    1059,
+    1486,
+    907,
+    872,
+    2084,
+    939
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT Talent": 15,
+    "Opp GW Go Big": 1
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6773,
+    1282,
+    2153,
+    2859,
+    1151,
+    6362,
+    998,
+    3176,
+    1887,
+    1740,
+    873,
+    1141,
+    2015,
+    14524,
+    1412,
+    3318
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT Talent": 14,
+    "Opp RW Rohan Aggro": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4287,
+    2485,
+    3184,
+    1248,
+    1722,
+    2344,
+    1921,
+    911,
+    744,
+    1116,
+    778,
+    1731,
+    3668,
+    797,
+    712,
+    1752
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Talent",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT Talent": 8,
+    "Opp UB Ring Control": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2911,
+    1935,
+    894,
+    2615,
+    705,
+    1009,
+    990,
+    1033,
+    968,
+    905,
+    556,
+    775,
+    850,
+    692,
+    1031,
+    983
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT Treasure5": 10,
+    "CUR Allies": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6063,
+    2831,
+    5568,
+    2369,
+    2214,
+    3039,
+    2244,
+    1345,
+    876,
+    1497,
+    1512,
+    1534,
+    720,
+    1039,
+    1210,
+    1452
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT Treasure5": 10,
+    "CUR Dwarves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4024,
+    4152,
+    8126,
+    1505,
+    1644,
+    2201,
+    1139,
+    1347,
+    1990,
+    666,
+    1145,
+    1218,
+    840,
+    1499,
+    2009,
+    3019
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT Treasure5": 9,
+    "CUR Elves": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3158,
+    2846,
+    1453,
+    2746,
+    669,
+    37704,
+    1096,
+    2412,
+    939,
+    777,
+    1242,
+    513,
+    1467,
+    578,
+    1651,
+    4997
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT Treasure5": 11,
+    "CUR Goblins": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    1614,
+    1107,
+    1984,
+    793,
+    3795,
+    1058,
+    725,
+    1129,
+    1633,
+    816,
+    2898,
+    597,
+    1232,
+    571,
+    547,
+    1082
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT Treasure5": 11,
+    "CUR Humans": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2566,
+    3608,
+    1362,
+    4203,
+    2086,
+    1121,
+    851,
+    904,
+    695,
+    1255,
+    960,
+    737,
+    1948,
+    1273,
+    616,
+    936
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT Treasure5": 12,
+    "CUR Otters": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2246,
+    1870,
+    787,
+    841,
+    2303,
+    750,
+    1476,
+    1325,
+    731,
+    578,
+    1048,
+    6098,
+    961,
+    1061,
+    355,
+    668
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT Treasure5": 11,
+    "CUR Rabbits": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3407,
+    1973,
+    10405,
+    1390,
+    938,
+    1285,
+    3193,
+    2769,
+    3504,
+    1734,
+    1517,
+    12135,
+    1351,
+    589,
+    652,
+    3813
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT Treasure5": 11,
+    "CUR Wolves": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    29192,
+    862,
+    916,
+    1616,
+    594,
+    563,
+    1093,
+    393,
+    3919,
+    420,
+    524,
+    682,
+    789,
+    4090,
+    1197,
+    656
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT Treasure5": 10,
+    "Opp BG-B Aggro Pests": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2349,
+    1591,
+    1710,
+    1715,
+    1456,
+    990,
+    5818,
+    736,
+    1104,
+    907,
+    939,
+    10546,
+    1275,
+    638,
+    547,
+    374
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT Treasure5": 12,
+    "Opp BR-B Goblin Burn": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3171,
+    889,
+    1771,
+    957,
+    1249,
+    1050,
+    1507,
+    1235,
+    820,
+    1523,
+    2460,
+    1174,
+    739,
+    1801,
+    1487,
+    701
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT Treasure5": 16,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2256,
+    4225,
+    863,
+    1670,
+    937,
+    974,
+    1737,
+    824,
+    1064,
+    584,
+    808,
+    2826,
+    522,
+    862,
+    584,
+    919
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT Treasure5": 14,
+    "Opp RW Rohan Aggro": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2951,
+    1784,
+    690,
+    2806,
+    1166,
+    1175,
+    1051,
+    1824,
+    1328,
+    1450,
+    645,
+    846,
+    840,
+    882,
+    751,
+    916
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Treasure5",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT Treasure5": 14,
+    "Opp UB Ring Control": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4672,
+    2791,
+    845,
+    3721,
+    1386,
+    1979,
+    1000,
+    1423,
+    1163,
+    1067,
+    636,
+    874,
+    1243,
+    1193,
+    1639,
+    1379
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Allies",
+   "wins": {
+    "X DT Wardens": 11,
+    "CUR Allies": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7077,
+    1435,
+    2211,
+    1235,
+    2193,
+    75035,
+    1306,
+    2748,
+    6714,
+    986,
+    1299,
+    911,
+    1564,
+    828,
+    5960,
+    2384
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X DT Wardens": 10,
+    "CUR Dwarves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3083,
+    5942,
+    857,
+    1090,
+    1386,
+    1064,
+    1697,
+    1137,
+    820,
+    1256,
+    730,
+    517,
+    694,
+    944,
+    642,
+    1061
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Elves",
+   "wins": {
+    "X DT Wardens": 8,
+    "CUR Elves": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5088,
+    958,
+    2144,
+    2799,
+    3052,
+    1334,
+    7860,
+    1385,
+    4075,
+    979,
+    1175,
+    743,
+    1756,
+    1068,
+    426,
+    1317
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Goblins",
+   "wins": {
+    "X DT Wardens": 9,
+    "CUR Goblins": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3664,
+    793,
+    1551,
+    2295,
+    928,
+    933,
+    1475,
+    1370,
+    589,
+    1062,
+    1464,
+    963,
+    1133,
+    1048,
+    844,
+    1379
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Humans",
+   "wins": {
+    "X DT Wardens": 10,
+    "CUR Humans": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4088,
+    2858,
+    1256,
+    3827,
+    1357,
+    2138,
+    1077,
+    818,
+    1022,
+    5929,
+    850,
+    725,
+    969,
+    699,
+    2079,
+    1435
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Otters",
+   "wins": {
+    "X DT Wardens": 15,
+    "CUR Otters": 1
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4339,
+    3237,
+    1233,
+    2165,
+    1060,
+    953,
+    1079,
+    2433,
+    1320,
+    952,
+    1452,
+    1574,
+    1166,
+    1634,
+    713,
+    1325
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X DT Wardens": 11,
+    "CUR Rabbits": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3494,
+    2153,
+    1966,
+    2926,
+    1958,
+    1127,
+    456,
+    543,
+    1703,
+    1121,
+    921,
+    986,
+    1365,
+    1046,
+    470,
+    830
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "CUR Wolves",
+   "wins": {
+    "X DT Wardens": 10,
+    "CUR Wolves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5252,
+    1912,
+    1800,
+    3611,
+    1262,
+    2088,
+    829,
+    458,
+    517,
+    724,
+    740,
+    731,
+    918,
+    358,
+    878,
+    1128
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X DT Wardens": 11,
+    "Opp BG-B Aggro Pests": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2366,
+    1120,
+    1271,
+    1636,
+    1033,
+    949,
+    1036,
+    1112,
+    826,
+    2497,
+    1865,
+    621,
+    2545,
+    1042,
+    918,
+    793
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X DT Wardens": 11,
+    "Opp BR-B Goblin Burn": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4444,
+    1443,
+    1060,
+    2023,
+    1026,
+    1062,
+    700,
+    660,
+    1396,
+    5014,
+    1059,
+    856,
+    617,
+    804,
+    908,
+    994
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X DT Wardens": 13,
+    "Opp GW Go Big": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4048,
+    1345,
+    1619,
+    2011,
+    1862,
+    2365,
+    1530,
+    853,
+    873,
+    1105,
+    587,
+    836,
+    496,
+    1507,
+    925,
+    1056
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X DT Wardens": 12,
+    "Opp RW Rohan Aggro": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3633,
+    1668,
+    1344,
+    688,
+    750,
+    3223,
+    669,
+    1044,
+    620,
+    628,
+    828,
+    900,
+    851,
+    523,
+    526,
+    923
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X DT Wardens",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X DT Wardens": 10,
+    "Opp UB Ring Control": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3547,
+    1567,
+    2140,
+    1121,
+    1058,
+    1114,
+    1237,
+    559,
+    1126,
+    897,
+    714,
+    1129,
+    712,
+    661,
+    363,
+    701
+   ],
+   "errors": 0
+  },
   {
    "a": "X DW LB",
    "b": "CUR Allies",
@@ -354329,14 +356591,14 @@
   "Black-Green Wolves (Upgrade)": 0.452,
   "Black-Red Goblins": 0.502127659574468,
   "Black-Red Goblins (Test)": 0.43333333333333335,
-  "CUR Allies": 0.5722222222222222,
-  "CUR Dwarves": 0.6476137624861266,
-  "CUR Elves": 0.4956949569495695,
-  "CUR Goblins": 0.43480934809348093,
-  "CUR Humans": 0.4354243542435424,
-  "CUR Otters": 0.41458333333333336,
-  "CUR Rabbits": 0.5916666666666667,
-  "CUR Wolves": 0.6094710947109471,
+  "CUR Allies": 0.5502450980392157,
+  "CUR Dwarves": 0.636986301369863,
+  "CUR Elves": 0.4907084785133566,
+  "CUR Goblins": 0.43089430894308944,
+  "CUR Humans": 0.42799070847851334,
+  "CUR Otters": 0.3854166666666667,
+  "CUR Rabbits": 0.5520833333333334,
+  "CUR Wolves": 0.5969802555168409,
   "Dwarves LTR1 Flowering+Anduril": 0.8333333333333334,
   "Dwarves LTR2 Smite": 0.75,
   "Dwarves LTR3 Eowyn+Gloin": 0.6666666666666666,
@@ -354358,11 +356620,11 @@
   "NOW Otters": 0.31794871794871793,
   "NOW Rabbits": 0.6576923076923077,
   "NOW Wolves": 0.6342592592592593,
-  "Opp BG-B Aggro Pests": 0.429465164606803,
-  "Opp BR-B Goblin Burn": 0.36700498731297576,
-  "Opp GW Go Big": 0.2531472359058566,
-  "Opp RW Rohan Aggro": 0.3101395730706076,
-  "Opp UB Ring Control": 0.3524972557628979,
+  "Opp BG-B Aggro Pests": 0.42915456986313333,
+  "Opp BR-B Goblin Burn": 0.3667161442416834,
+  "Opp GW Go Big": 0.25210712343665037,
+  "Opp RW Rohan Aggro": 0.30906742794997283,
+  "Opp UB Ring Control": 0.35223555070883317,
   "Red-White Dwarves": 0.6253968253968254,
   "Red-White Dwarves (Test)": 0.6666666666666666,
   "Red-White Dwarves (Upgrade)": 0.616,
@@ -354505,6 +356767,12 @@
   "X D9 Wolves now": 0.7595238095238095,
   "X DQ0 owned Oin+Spark": 0.704,
   "X DQ0b": 0.696,
+  "X DT Beatstick": 0.7019230769230769,
+  "X DT FaceBreaker": 0.6778846153846154,
+  "X DT Gloin": 0.7403846153846154,
+  "X DT Talent": 0.6586538461538461,
+  "X DT Treasure5": 0.7259615384615384,
+  "X DT Wardens": 0.6778846153846154,
   "X DT test": 0.6881818181818182,
   "X DW Bodies": 0.6923076923076923,
   "X DW Gear": 0.6394230769230769,
