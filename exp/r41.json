@@ -1,0 +1,5 @@
+{"MIX BG Midrange":[
+ {"name":"BG Equip","cut":{"Galion, Elvenking's Butler":2,"Grapple with Death":1,"Epic Downfall":1},"add":{"Umezawa's Jitte|PZA":1,"Sword of Vengeance|BLB":1,"Crude Bent Blade|HOB":2}},
+ {"name":"BG Equip Bats","cut":{"Galion, Elvenking's Butler":2,"Grapple with Death":1,"Epic Downfall":1,"Large Bear":2,"Canyon Crawler":1},"add":{"Umezawa's Jitte|PZA":1,"Sword of Vengeance|BLB":1,"Crude Bent Blade|HOB":2,"Dreaded Bat-Cloud|HOB":3}},
+ {"name":"BG Equip Removal","cut":{"Galion, Elvenking's Butler":2,"Grapple with Death":1,"Epic Downfall":1,"Duskwatch Hunter":2},"add":{"Umezawa's Jitte|PZA":1,"Sword of Vengeance|BLB":1,"Crude Bent Blade|HOB":2,"Gnashing of Teeth|HOB":2}}
+]}
