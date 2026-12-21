@@ -1,6 +1,1137 @@
 {
- "updated": "2026-12-21 18:37 UTC",
+ "updated": "2026-12-21 18:44 UTC",
  "matchups": [
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Allies",
+   "wins": {
+    "X BG Equip Bats": 3,
+    "CUR Allies": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4245,
+    2339,
+    1072,
+    1093,
+    1218,
+    2221,
+    1781,
+    1102,
+    1029,
+    5650,
+    13454,
+    626,
+    787,
+    1387,
+    907,
+    838
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X BG Equip Bats": 5,
+    "CUR Dwarves": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3264,
+    1035,
+    1426,
+    735,
+    1102,
+    1165,
+    4740,
+    1136,
+    2669,
+    1034,
+    490,
+    1229,
+    1057,
+    551,
+    896,
+    771
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Elves",
+   "wins": {
+    "X BG Equip Bats": 7,
+    "CUR Elves": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3301,
+    1009,
+    721,
+    1071,
+    1444,
+    2611,
+    2026,
+    957,
+    1334,
+    592,
+    1515,
+    4848,
+    1150,
+    728,
+    739,
+    1875
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Goblins",
+   "wins": {
+    "X BG Equip Bats": 7,
+    "CUR Goblins": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2353,
+    1433,
+    1087,
+    1677,
+    1294,
+    733,
+    1260,
+    1071,
+    991,
+    506,
+    3120,
+    454,
+    1641,
+    919,
+    861,
+    775
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Humans",
+   "wins": {
+    "X BG Equip Bats": 8,
+    "CUR Humans": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5734,
+    2966,
+    1975,
+    1529,
+    697,
+    1704,
+    5431,
+    2135,
+    1629,
+    2456,
+    2228,
+    603,
+    1462,
+    2230,
+    1299,
+    593
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Otters",
+   "wins": {
+    "X BG Equip Bats": 8,
+    "CUR Otters": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2948,
+    1770,
+    1428,
+    979,
+    1194,
+    1651,
+    1438,
+    856,
+    1132,
+    1439,
+    1094,
+    1281,
+    1368,
+    980,
+    968,
+    939
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X BG Equip Bats": 6,
+    "CUR Rabbits": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4768,
+    2161,
+    2144,
+    2584,
+    1040,
+    1480,
+    3701,
+    1822,
+    1890,
+    2086,
+    1030,
+    1036,
+    875,
+    1063,
+    2866,
+    1405
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "CUR Wolves",
+   "wins": {
+    "X BG Equip Bats": 6,
+    "CUR Wolves": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2646,
+    921,
+    1217,
+    1669,
+    806,
+    774,
+    661,
+    1694,
+    703,
+    510,
+    1274,
+    541,
+    576,
+    406,
+    635,
+    547
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X BG Equip Bats": 4,
+    "Opp BG-B Aggro Pests": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2138,
+    1410,
+    2873,
+    1037,
+    722,
+    1006,
+    1469,
+    750,
+    1132,
+    997,
+    556,
+    739,
+    860,
+    587,
+    919,
+    764
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X BG Equip Bats": 7,
+    "Opp BR-B Goblin Burn": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2588,
+    2943,
+    1594,
+    989,
+    1108,
+    1271,
+    1513,
+    816,
+    768,
+    1191,
+    829,
+    787,
+    588,
+    844,
+    619,
+    812
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X BG Equip Bats": 12,
+    "Opp GW Go Big": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2348,
+    1060,
+    1369,
+    1087,
+    1130,
+    609,
+    756,
+    938,
+    656,
+    1050,
+    945,
+    737,
+    895,
+    708,
+    584,
+    1116
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X BG Equip Bats": 5,
+    "Opp RW Rohan Aggro": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5297,
+    1694,
+    1603,
+    1733,
+    1250,
+    1943,
+    3458,
+    1430,
+    930,
+    1291,
+    1072,
+    1010,
+    1115,
+    738,
+    2166,
+    853
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Bats",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X BG Equip Bats": 8,
+    "Opp UB Ring Control": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2717,
+    2041,
+    2371,
+    1348,
+    711,
+    860,
+    2424,
+    1441,
+    630,
+    674,
+    1450,
+    496,
+    1075,
+    757,
+    562,
+    503
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Allies",
+   "wins": {
+    "X BG Equip Removal": 6,
+    "CUR Allies": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5331,
+    1387,
+    2288,
+    1246,
+    1078,
+    1652,
+    2100,
+    1887,
+    1221,
+    863,
+    931,
+    1559,
+    1472,
+    1723,
+    4453,
+    710
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X BG Equip Removal": 6,
+    "CUR Dwarves": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2956,
+    2162,
+    1888,
+    1456,
+    1569,
+    2188,
+    2310,
+    1062,
+    864,
+    1279,
+    1045,
+    1399,
+    1736,
+    1467,
+    785,
+    1354
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Elves",
+   "wins": {
+    "X BG Equip Removal": 5,
+    "CUR Elves": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2329,
+    913,
+    1201,
+    870,
+    1220,
+    1621,
+    2529,
+    1074,
+    1674,
+    819,
+    971,
+    2038,
+    3101,
+    498,
+    895,
+    1241
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Goblins",
+   "wins": {
+    "X BG Equip Removal": 7,
+    "CUR Goblins": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2625,
+    1086,
+    1044,
+    2975,
+    1306,
+    1161,
+    801,
+    813,
+    1184,
+    1231,
+    1142,
+    702,
+    594,
+    1236,
+    979,
+    837
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Humans",
+   "wins": {
+    "X BG Equip Removal": 10,
+    "CUR Humans": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2832,
+    2148,
+    1409,
+    1743,
+    1696,
+    1866,
+    1231,
+    1114,
+    718,
+    849,
+    1010,
+    1375,
+    4493,
+    1736,
+    1150,
+    1856
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Otters",
+   "wins": {
+    "X BG Equip Removal": 11,
+    "CUR Otters": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6637,
+    2661,
+    3501,
+    1339,
+    962,
+    1338,
+    2123,
+    1513,
+    1610,
+    654,
+    2324,
+    595,
+    1951,
+    985,
+    1066,
+    1411
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X BG Equip Removal": 6,
+    "CUR Rabbits": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5233,
+    2543,
+    3418,
+    1549,
+    2276,
+    1161,
+    1133,
+    754,
+    1055,
+    1989,
+    1700,
+    852,
+    655,
+    505,
+    1034,
+    985
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "CUR Wolves",
+   "wins": {
+    "X BG Equip Removal": 4,
+    "CUR Wolves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2855,
+    935,
+    1442,
+    677,
+    1215,
+    565,
+    1642,
+    783,
+    765,
+    610,
+    519,
+    739,
+    579,
+    538,
+    1260,
+    391
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X BG Equip Removal": 6,
+    "Opp BG-B Aggro Pests": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4136,
+    2906,
+    933,
+    882,
+    1911,
+    1430,
+    2088,
+    2080,
+    1097,
+    1124,
+    961,
+    709,
+    721,
+    446,
+    832,
+    1236
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X BG Equip Removal": 10,
+    "Opp BR-B Goblin Burn": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3409,
+    1394,
+    1916,
+    1410,
+    1363,
+    1620,
+    639,
+    909,
+    894,
+    1012,
+    1349,
+    641,
+    1110,
+    761,
+    1040,
+    1037
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X BG Equip Removal": 11,
+    "Opp GW Go Big": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2927,
+    2177,
+    785,
+    913,
+    1268,
+    880,
+    705,
+    966,
+    870,
+    632,
+    1218,
+    1489,
+    1456,
+    502,
+    1073,
+    624
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X BG Equip Removal": 10,
+    "Opp RW Rohan Aggro": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2417,
+    1873,
+    1218,
+    1217,
+    1843,
+    1418,
+    873,
+    755,
+    651,
+    616,
+    466,
+    619,
+    1008,
+    664,
+    831,
+    758
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip Removal",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X BG Equip Removal": 11,
+    "Opp UB Ring Control": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2470,
+    2562,
+    1873,
+    1101,
+    1736,
+    1138,
+    641,
+    664,
+    807,
+    838,
+    951,
+    478,
+    565,
+    1028,
+    1966,
+    952
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Allies",
+   "wins": {
+    "X BG Equip": 6,
+    "CUR Allies": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    8346,
+    1950,
+    2042,
+    2498,
+    1568,
+    1622,
+    1174,
+    983,
+    956,
+    696,
+    1507,
+    853,
+    1041,
+    962,
+    938,
+    2068
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X BG Equip": 4,
+    "CUR Dwarves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4195,
+    1565,
+    867,
+    743,
+    2377,
+    1157,
+    1749,
+    1287,
+    1143,
+    1416,
+    3581,
+    1147,
+    2554,
+    876,
+    1512,
+    926
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Elves",
+   "wins": {
+    "X BG Equip": 9,
+    "CUR Elves": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3702,
+    1485,
+    1098,
+    1385,
+    1043,
+    2386,
+    1287,
+    1571,
+    3052,
+    762,
+    1637,
+    603,
+    587,
+    744,
+    832,
+    502
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Goblins",
+   "wins": {
+    "X BG Equip": 7,
+    "CUR Goblins": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2569,
+    1023,
+    1147,
+    2057,
+    1679,
+    1346,
+    578,
+    317,
+    1302,
+    836,
+    807,
+    628,
+    503,
+    566,
+    470,
+    661
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Humans",
+   "wins": {
+    "X BG Equip": 8,
+    "CUR Humans": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4992,
+    4300,
+    3136,
+    2795,
+    3676,
+    656,
+    1542,
+    1570,
+    2226,
+    1090,
+    1907,
+    2198,
+    1273,
+    1440,
+    912,
+    1934
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Otters",
+   "wins": {
+    "X BG Equip": 12,
+    "CUR Otters": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4068,
+    1195,
+    1508,
+    1478,
+    963,
+    1103,
+    1877,
+    1178,
+    1271,
+    922,
+    1089,
+    1452,
+    897,
+    806,
+    943,
+    1162
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X BG Equip": 5,
+    "CUR Rabbits": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    8051,
+    6392,
+    1161,
+    1919,
+    1852,
+    1718,
+    978,
+    6162,
+    1429,
+    1398,
+    1151,
+    824,
+    3729,
+    1259,
+    933,
+    925
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "CUR Wolves",
+   "wins": {
+    "X BG Equip": 4,
+    "CUR Wolves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5451,
+    1395,
+    1100,
+    828,
+    892,
+    823,
+    625,
+    806,
+    714,
+    1207,
+    845,
+    878,
+    523,
+    747,
+    582,
+    381
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X BG Equip": 7,
+    "Opp BG-B Aggro Pests": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2619,
+    2037,
+    3941,
+    1125,
+    913,
+    1623,
+    1232,
+    1286,
+    962,
+    666,
+    606,
+    798,
+    1009,
+    888,
+    1580,
+    14320
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X BG Equip": 6,
+    "Opp BR-B Goblin Burn": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2740,
+    1077,
+    1051,
+    1365,
+    1118,
+    1358,
+    938,
+    1568,
+    1380,
+    988,
+    786,
+    796,
+    959,
+    1357,
+    826,
+    799
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X BG Equip": 13,
+    "Opp GW Go Big": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2874,
+    3145,
+    1678,
+    1160,
+    677,
+    732,
+    1793,
+    1032,
+    952,
+    2133,
+    570,
+    989,
+    1206,
+    428,
+    810,
+    907
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X BG Equip": 10,
+    "Opp RW Rohan Aggro": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    9203,
+    1024,
+    1819,
+    4600,
+    1389,
+    827,
+    700,
+    1438,
+    920,
+    2142,
+    974,
+    934,
+    977,
+    2162,
+    1058,
+    723
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X BG Equip",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X BG Equip": 11,
+    "Opp UB Ring Control": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2480,
+    1336,
+    817,
+    1685,
+    1708,
+    2023,
+    621,
+    704,
+    594,
+    1048,
+    605,
+    1120,
+    737,
+    775,
+    359,
+    1056
+   ],
+   "errors": 0
+  },
   {
    "a": "MIX BG Midrange",
    "b": "CUR Allies",
@@ -347921,14 +349052,14 @@
   "Black-Green Wolves (Upgrade)": 0.452,
   "Black-Red Goblins": 0.502127659574468,
   "Black-Red Goblins (Test)": 0.43333333333333335,
-  "CUR Allies": 0.609375,
-  "CUR Dwarves": 0.6499261447562777,
-  "CUR Elves": 0.5051698670605613,
-  "CUR Goblins": 0.45125553914327915,
-  "CUR Humans": 0.4527326440177253,
-  "CUR Otters": 0.5144230769230769,
-  "CUR Rabbits": 0.7067307692307693,
-  "CUR Wolves": 0.6322008862629247,
+  "CUR Allies": 0.6169354838709677,
+  "CUR Dwarves": 0.6512125534950072,
+  "CUR Elves": 0.507132667617689,
+  "CUR Goblins": 0.4550641940085592,
+  "CUR Humans": 0.4529243937232525,
+  "CUR Otters": 0.484375,
+  "CUR Rabbits": 0.6953125,
+  "CUR Wolves": 0.6348074179743224,
   "Dwarves LTR1 Flowering+Anduril": 0.8333333333333334,
   "Dwarves LTR2 Smite": 0.75,
   "Dwarves LTR3 Eowyn+Gloin": 0.6666666666666666,
@@ -347949,11 +349080,11 @@
   "NOW Otters": 0.31794871794871793,
   "NOW Rabbits": 0.6576923076923077,
   "NOW Wolves": 0.6342592592592593,
-  "Opp BG-B Aggro Pests": 0.4298131725458266,
-  "Opp BR-B Goblin Burn": 0.3671551800017604,
-  "Opp GW Go Big": 0.2548103736754044,
-  "Opp RW Rohan Aggro": 0.31058282208588955,
-  "Opp UB Ring Control": 0.35318791946308725,
+  "Opp BG-B Aggro Pests": 0.4300411070321602,
+  "Opp BR-B Goblin Burn": 0.3673173305196518,
+  "Opp GW Go Big": 0.2547943301834352,
+  "Opp RW Rohan Aggro": 0.3111450806003335,
+  "Opp UB Ring Control": 0.3532608695652174,
   "Red-White Dwarves": 0.6253968253968254,
   "Red-White Dwarves (Test)": 0.6666666666666666,
   "Red-White Dwarves (Upgrade)": 0.616,
@@ -348008,6 +349139,9 @@
   "X B9 Wo both": 0.76,
   "X BEST Aggro RW": 0.6346153846153846,
   "X BEST Ninjas WB": 0.4519230769230769,
+  "X BG Equip": 0.49038461538461536,
+  "X BG Equip Bats": 0.41346153846153844,
+  "X BG Equip Removal": 0.4951923076923077,
   "X BO1 Archmage": 0.3541666666666667,
   "X BO10 Slash": 0.36041666666666666,
   "X BO11 RaphaelNW": 0.34375,
