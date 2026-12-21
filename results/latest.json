@@ -1,6 +1,474 @@
 {
- "updated": "2026-12-21 13:03 UTC",
+ "updated": "2026-12-21 18:24 UTC",
  "matchups": [
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Allies",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Allies": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Dwarves",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Dwarves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Elves",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Elves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Goblins",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Goblins": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Humans",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Humans": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Otters",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Otters": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Rabbits",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Rabbits": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "CUR Wolves",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "CUR Wolves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "Opp BG-B Aggro Pests": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "Opp BR-B Goblin Burn": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "Opp RW Rohan Aggro": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX BG Midrange",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "MIX BG Midrange": 0,
+    "Opp UB Ring Control": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Allies",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Allies": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Dwarves",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Dwarves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Elves",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Elves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Goblins",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Goblins": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Humans",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Humans": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Otters",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Otters": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Rabbits",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Rabbits": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "CUR Wolves",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "CUR Wolves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "Opp BG-B Aggro Pests": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "Opp BR-B Goblin Burn": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "Opp RW Rohan Aggro": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UB Flyers",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "MIX UB Flyers": 0,
+    "Opp UB Ring Control": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Allies",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Allies": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Dwarves",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Dwarves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Elves",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Elves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Goblins",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Goblins": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Humans",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Humans": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Otters",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Otters": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Rabbits",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Rabbits": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "CUR Wolves",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "CUR Wolves": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "Opp BG-B Aggro Pests": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "Opp BR-B Goblin Burn": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "Opp RW Rohan Aggro": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
+  {
+   "a": "MIX UG Beasts",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "MIX UG Beasts": 0,
+    "Opp UB Ring Control": 0
+   },
+   "draws": 0,
+   "games": 0,
+   "ms": [],
+   "errors": 1
+  },
   {
    "a": "BEST Removal BR",
    "b": "CUR Allies",
@@ -346808,6 +347276,9 @@
   "Friend Black-Red (Lorwyn Goblins)": 0.3382403233328152,
   "Green-Blue Elves": 0.4829787234042553,
   "Green-Blue Elves (Entwurf)": 0.378,
+  "MIX BG Midrange": 0,
+  "MIX UB Flyers": 0,
+  "MIX UG Beasts": 0,
   "NOW Dwarves": 0.6871794871794872,
   "NOW Elves": 0.44722222222222224,
   "NOW Goblins": 0.462037037037037,
