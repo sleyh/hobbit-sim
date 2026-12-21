@@ -1,0 +1,38 @@
+{
+ "TMT Alliance RW": [
+  {
+   "name": "BEST Aggro RW",
+   "cut": {
+    "Mouser Attack!": 2,
+    "Go Ninja Go": 1,
+    "Spicy Oatmeal Pizza": 1,
+    "Hard-Won Jitte": 1,
+    "The Last Ronin's Technique": 2,
+    "Mighty Mutanimals": 1
+   },
+   "add": {
+    "Umezawa's Jitte|PZA": 1,
+    "Sword of Vengeance|BLB": 1,
+    "\u00c9owyn, Fearless Knight|LTR": 1,
+    "Crib Swap|ECL": 1,
+    "Erode|SOS": 1,
+    "Lightning Strike|TLA": 2,
+    "Iroh, Tea Master|TLA": 1
+   }
+  }
+ ],
+ "X W3 Ninjas both": [
+  {
+   "name": "BEST Ninjas WB",
+   "cut": {
+    "Karai's Technique": 1,
+    "Leonardo, Cutting Edge": 1,
+    "Koya, Death from Above": 1
+   },
+   "add": {
+    "Erode|SOS": 1,
+    "Bilbo's Deadly Slice|HOB": 2
+   }
+  }
+ ]
+}
