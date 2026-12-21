@@ -1,0 +1,40 @@
+{
+ "TMT Ninjas WB": [
+  {
+   "name": "W1 Ninjas more removal",
+   "cut": {
+    "Leonardo, Leader in Blue": 2
+   },
+   "add": {
+    "Anchovy & Banana Pizza|TMT": 1,
+    "Grounded for Life|TMT": 1
+   }
+  },
+  {
+   "name": "W2 Ninjas bigger threats",
+   "cut": {
+    "Leonardo, Leader in Blue": 2,
+    "Foot Mystic": 1
+   },
+   "add": {
+    "Foot Ninjas|TMT": 2,
+    "Leonardo, the Balance|TMT": 1
+   }
+  },
+  {
+   "name": "W3 Ninjas both",
+   "cut": {
+    "Leonardo, Leader in Blue": 2,
+    "Foot Mystic": 1,
+    "Stomped by the Foot": 1,
+    "Uneasy Alliance": 1
+   },
+   "add": {
+    "Foot Ninjas|TMT": 2,
+    "Leonardo, the Balance|TMT": 1,
+    "Anchovy & Banana Pizza|TMT": 1,
+    "Grounded for Life|TMT": 1
+   }
+  }
+ ]
+}
