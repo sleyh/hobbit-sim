@@ -1,6 +1,2268 @@
 {
- "updated": "2026-12-21 12:19 UTC",
+ "updated": "2026-12-21 12:32 UTC",
  "matchups": [
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Allies",
+   "wins": {
+    "TMT Alliance RW": 10,
+    "CUR Allies": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6320,
+    2599,
+    1702,
+    3170,
+    920,
+    1254,
+    1430,
+    2411,
+    1793,
+    1220,
+    3562,
+    1988,
+    1775,
+    1369,
+    768,
+    945
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Dwarves",
+   "wins": {
+    "TMT Alliance RW": 4,
+    "CUR Dwarves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3686,
+    3082,
+    2813,
+    2283,
+    1846,
+    1542,
+    2705,
+    1852,
+    1382,
+    1043,
+    704,
+    1278,
+    1179,
+    956,
+    916,
+    806
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Elves",
+   "wins": {
+    "TMT Alliance RW": 10,
+    "CUR Elves": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4490,
+    1304,
+    2895,
+    3529,
+    1161,
+    2733,
+    1264,
+    1330,
+    2820,
+    894,
+    735,
+    671,
+    1328,
+    558,
+    504,
+    1056
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Goblins",
+   "wins": {
+    "TMT Alliance RW": 11,
+    "CUR Goblins": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2546,
+    1206,
+    703,
+    1108,
+    1009,
+    1591,
+    620,
+    994,
+    1474,
+    1011,
+    1038,
+    1026,
+    883,
+    1314,
+    963,
+    999
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Humans",
+   "wins": {
+    "TMT Alliance RW": 12,
+    "CUR Humans": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4347,
+    4740,
+    1948,
+    1328,
+    1549,
+    2099,
+    908,
+    1279,
+    1329,
+    749,
+    2317,
+    904,
+    2308,
+    1077,
+    767,
+    955
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Otters",
+   "wins": {
+    "TMT Alliance RW": 7,
+    "CUR Otters": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4280,
+    1754,
+    1580,
+    1082,
+    2009,
+    1659,
+    2034,
+    1003,
+    823,
+    2072,
+    1335,
+    1499,
+    1054,
+    1343,
+    724,
+    615
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Rabbits",
+   "wins": {
+    "TMT Alliance RW": 3,
+    "CUR Rabbits": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3634,
+    4124,
+    1877,
+    2111,
+    5615,
+    2182,
+    685,
+    975,
+    1356,
+    14914,
+    1747,
+    680,
+    779,
+    1327,
+    1068,
+    1230
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "CUR Wolves",
+   "wins": {
+    "TMT Alliance RW": 2,
+    "CUR Wolves": 14
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4266,
+    1890,
+    1661,
+    1480,
+    3348,
+    1195,
+    2281,
+    2068,
+    1276,
+    1295,
+    980,
+    900,
+    683,
+    7268,
+    1248,
+    1636
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "TMT Alliance RW": 12,
+    "Opp BG-B Aggro Pests": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4828,
+    2796,
+    10172,
+    2251,
+    3842,
+    782,
+    6776,
+    2040,
+    974,
+    1379,
+    590,
+    1956,
+    797,
+    1184,
+    1658,
+    877
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "TMT Alliance RW": 14,
+    "Opp BR-B Goblin Burn": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2409,
+    1688,
+    1260,
+    6937,
+    719,
+    888,
+    825,
+    1874,
+    763,
+    1349,
+    1522,
+    751,
+    645,
+    621,
+    662,
+    1323
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "TMT Alliance RW": 11,
+    "Opp GW Go Big": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3707,
+    1200,
+    1093,
+    1296,
+    1596,
+    968,
+    828,
+    2391,
+    1083,
+    845,
+    692,
+    1383,
+    1095,
+    778,
+    799,
+    1416
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "TMT Alliance RW": 14,
+    "Opp RW Rohan Aggro": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4152,
+    9049,
+    1226,
+    2016,
+    1800,
+    1056,
+    2596,
+    1231,
+    1350,
+    891,
+    1427,
+    706,
+    898,
+    1213,
+    883,
+    2134
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Alliance RW",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "TMT Alliance RW": 13,
+    "Opp UB Ring Control": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3644,
+    1962,
+    1561,
+    1957,
+    1043,
+    2071,
+    777,
+    989,
+    1334,
+    1491,
+    1196,
+    1461,
+    1487,
+    1038,
+    613,
+    1133
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Allies",
+   "wins": {
+    "TMT Mutants BG": 3,
+    "CUR Allies": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6689,
+    1462,
+    1732,
+    834,
+    1314,
+    1305,
+    725,
+    587,
+    1187,
+    5956,
+    578,
+    637,
+    953,
+    3890,
+    1986,
+    865
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Dwarves",
+   "wins": {
+    "TMT Mutants BG": 7,
+    "CUR Dwarves": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3026,
+    5152,
+    2303,
+    1286,
+    1636,
+    1035,
+    1888,
+    993,
+    3875,
+    1117,
+    1412,
+    834,
+    1134,
+    485,
+    535,
+    892
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Elves",
+   "wins": {
+    "TMT Mutants BG": 3,
+    "CUR Elves": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3414,
+    2436,
+    3949,
+    3720,
+    1634,
+    2160,
+    2618,
+    1306,
+    1247,
+    1108,
+    2498,
+    1777,
+    989,
+    776,
+    1242,
+    4421
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Goblins",
+   "wins": {
+    "TMT Mutants BG": 3,
+    "CUR Goblins": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2415,
+    1092,
+    1554,
+    1968,
+    1003,
+    616,
+    898,
+    730,
+    1074,
+    1265,
+    780,
+    639,
+    576,
+    1037,
+    876,
+    678
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Humans",
+   "wins": {
+    "TMT Mutants BG": 8,
+    "CUR Humans": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3540,
+    1457,
+    1420,
+    1803,
+    1793,
+    1224,
+    1092,
+    1626,
+    1205,
+    1007,
+    1339,
+    1106,
+    682,
+    1531,
+    977,
+    850
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Otters",
+   "wins": {
+    "TMT Mutants BG": 7,
+    "CUR Otters": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5525,
+    920,
+    3318,
+    1230,
+    1128,
+    1571,
+    2913,
+    2611,
+    726,
+    2850,
+    1268,
+    2131,
+    1045,
+    2404,
+    1814,
+    3083
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Rabbits",
+   "wins": {
+    "TMT Mutants BG": 5,
+    "CUR Rabbits": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6113,
+    2135,
+    2500,
+    810,
+    3142,
+    1843,
+    2217,
+    856,
+    1404,
+    1412,
+    733,
+    1631,
+    1241,
+    2979,
+    1053,
+    1609
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "CUR Wolves",
+   "wins": {
+    "TMT Mutants BG": 4,
+    "CUR Wolves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4758,
+    3098,
+    3170,
+    4117,
+    903,
+    1138,
+    1334,
+    1318,
+    2941,
+    939,
+    2111,
+    4219,
+    473,
+    611,
+    548,
+    1220
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "TMT Mutants BG": 3,
+    "Opp BG-B Aggro Pests": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3464,
+    2893,
+    1961,
+    1408,
+    2057,
+    2691,
+    1244,
+    1352,
+    2127,
+    734,
+    921,
+    1368,
+    1538,
+    466,
+    938,
+    1012
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "TMT Mutants BG": 9,
+    "Opp BR-B Goblin Burn": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2346,
+    1339,
+    2064,
+    585,
+    2088,
+    652,
+    1015,
+    1848,
+    914,
+    695,
+    570,
+    938,
+    1637,
+    574,
+    864,
+    883
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "TMT Mutants BG": 13,
+    "Opp GW Go Big": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4791,
+    2303,
+    3618,
+    1159,
+    1939,
+    1077,
+    6756,
+    1226,
+    1210,
+    533,
+    2678,
+    1065,
+    1322,
+    899,
+    615,
+    1035
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "TMT Mutants BG": 10,
+    "Opp RW Rohan Aggro": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4305,
+    3101,
+    2213,
+    1985,
+    894,
+    1574,
+    1026,
+    822,
+    2077,
+    1352,
+    1541,
+    1087,
+    476,
+    1139,
+    484,
+    1037
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Mutants BG",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "TMT Mutants BG": 5,
+    "Opp UB Ring Control": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3301,
+    1825,
+    6564,
+    2113,
+    947,
+    676,
+    844,
+    767,
+    828,
+    874,
+    817,
+    663,
+    889,
+    998,
+    629,
+    801
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Allies",
+   "wins": {
+    "TMT Robots UR": 3,
+    "CUR Allies": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    8863,
+    3558,
+    2506,
+    2721,
+    6694,
+    1209,
+    3459,
+    982,
+    2489,
+    2010,
+    1430,
+    1011,
+    3891,
+    1041,
+    2210,
+    4317
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Dwarves",
+   "wins": {
+    "TMT Robots UR": 2,
+    "CUR Dwarves": 14
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    16600,
+    3107,
+    1015,
+    3305,
+    3042,
+    1313,
+    721,
+    673,
+    1510,
+    1643,
+    2570,
+    1936,
+    2092,
+    2647,
+    1406,
+    1769
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Elves",
+   "wins": {
+    "TMT Robots UR": 4,
+    "CUR Elves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5748,
+    1089,
+    1722,
+    2153,
+    1802,
+    2424,
+    2577,
+    3410,
+    951,
+    879,
+    1041,
+    1380,
+    2052,
+    672,
+    1062,
+    1684
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Goblins",
+   "wins": {
+    "TMT Robots UR": 7,
+    "CUR Goblins": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3459,
+    1913,
+    1710,
+    1513,
+    1373,
+    1004,
+    1328,
+    1317,
+    845,
+    839,
+    1007,
+    1491,
+    1631,
+    972,
+    1012,
+    2445
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Humans",
+   "wins": {
+    "TMT Robots UR": 8,
+    "CUR Humans": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4106,
+    2355,
+    3604,
+    988,
+    2601,
+    1679,
+    2069,
+    1247,
+    1079,
+    1372,
+    1101,
+    900,
+    985,
+    538,
+    1275,
+    1086
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Otters",
+   "wins": {
+    "TMT Robots UR": 8,
+    "CUR Otters": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5190,
+    1471,
+    2163,
+    2048,
+    2375,
+    2358,
+    1586,
+    1658,
+    3308,
+    2237,
+    3666,
+    2257,
+    1240,
+    1453,
+    1200,
+    1222
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Rabbits",
+   "wins": {
+    "TMT Robots UR": 6,
+    "CUR Rabbits": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6021,
+    2120,
+    3965,
+    1623,
+    2724,
+    1235,
+    791,
+    2829,
+    2395,
+    1905,
+    1863,
+    1406,
+    2900,
+    1151,
+    1529,
+    1865
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "CUR Wolves",
+   "wins": {
+    "TMT Robots UR": 6,
+    "CUR Wolves": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4359,
+    2981,
+    2480,
+    1266,
+    2048,
+    2351,
+    3650,
+    1173,
+    1519,
+    2111,
+    1007,
+    962,
+    1335,
+    826,
+    43661,
+    1190
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "TMT Robots UR": 9,
+    "Opp BG-B Aggro Pests": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    9731,
+    3354,
+    5939,
+    1375,
+    896,
+    1327,
+    1034,
+    1176,
+    1400,
+    1789,
+    1156,
+    1378,
+    1373,
+    1339,
+    4619,
+    4645
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "TMT Robots UR": 11,
+    "Opp BR-B Goblin Burn": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    19420,
+    3059,
+    2854,
+    1889,
+    2131,
+    1782,
+    2383,
+    2293,
+    1750,
+    951,
+    2343,
+    2191,
+    1091,
+    1181,
+    1334,
+    2882
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "TMT Robots UR": 11,
+    "Opp GW Go Big": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3742,
+    2591,
+    1832,
+    2671,
+    1264,
+    1457,
+    886,
+    636,
+    1223,
+    1801,
+    1161,
+    707,
+    1669,
+    1252,
+    5658,
+    829
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "TMT Robots UR": 12,
+    "Opp RW Rohan Aggro": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4289,
+    1122,
+    924,
+    2171,
+    957,
+    1321,
+    968,
+    1584,
+    1408,
+    1803,
+    1011,
+    505,
+    827,
+    552,
+    830,
+    907
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Robots UR",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "TMT Robots UR": 10,
+    "Opp UB Ring Control": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4187,
+    1319,
+    1661,
+    2071,
+    2934,
+    810,
+    1089,
+    1275,
+    1244,
+    1370,
+    1320,
+    894,
+    1474,
+    1104,
+    1268,
+    628
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Allies",
+   "wins": {
+    "X W1 Ninjas more removal": 7,
+    "CUR Allies": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5488,
+    1722,
+    1214,
+    2796,
+    3672,
+    2052,
+    2252,
+    2280,
+    1038,
+    1186,
+    1199,
+    2536,
+    751,
+    3209,
+    1799,
+    2417
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X W1 Ninjas more removal": 1,
+    "CUR Dwarves": 15
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3553,
+    1914,
+    1229,
+    1459,
+    2493,
+    1826,
+    1191,
+    3145,
+    1169,
+    1436,
+    1217,
+    855,
+    1837,
+    1105,
+    1400,
+    1746
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Elves",
+   "wins": {
+    "X W1 Ninjas more removal": 8,
+    "CUR Elves": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6788,
+    2466,
+    2090,
+    2832,
+    1949,
+    3160,
+    1585,
+    1648,
+    1786,
+    3093,
+    789,
+    1198,
+    1029,
+    803,
+    698,
+    1190
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Goblins",
+   "wins": {
+    "X W1 Ninjas more removal": 9,
+    "CUR Goblins": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3522,
+    3675,
+    1233,
+    1660,
+    1735,
+    1165,
+    2102,
+    1666,
+    1267,
+    1464,
+    1466,
+    1145,
+    769,
+    961,
+    1530,
+    1438
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Humans",
+   "wins": {
+    "X W1 Ninjas more removal": 6,
+    "CUR Humans": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5884,
+    6399,
+    2288,
+    2788,
+    3383,
+    3495,
+    3303,
+    1283,
+    1969,
+    1962,
+    4183,
+    2349,
+    2288,
+    7882,
+    1035,
+    1180
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Otters",
+   "wins": {
+    "X W1 Ninjas more removal": 9,
+    "CUR Otters": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5404,
+    2220,
+    1588,
+    2801,
+    1475,
+    1666,
+    1235,
+    1081,
+    2497,
+    1920,
+    1840,
+    761,
+    1152,
+    837,
+    558,
+    826
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X W1 Ninjas more removal": 5,
+    "CUR Rabbits": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    8206,
+    2487,
+    3100,
+    1639,
+    2901,
+    1558,
+    1384,
+    4728,
+    2885,
+    916,
+    1871,
+    1115,
+    1908,
+    2772,
+    3597,
+    2764
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "CUR Wolves",
+   "wins": {
+    "X W1 Ninjas more removal": 4,
+    "CUR Wolves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3406,
+    963,
+    1722,
+    919,
+    835,
+    1261,
+    2207,
+    1212,
+    680,
+    1340,
+    1112,
+    1347,
+    858,
+    2332,
+    987,
+    831
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X W1 Ninjas more removal": 4,
+    "Opp BG-B Aggro Pests": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4136,
+    3810,
+    3408,
+    2292,
+    1509,
+    954,
+    3764,
+    1407,
+    4668,
+    3447,
+    848,
+    910,
+    5691,
+    1353,
+    2382,
+    2513
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X W1 Ninjas more removal": 7,
+    "Opp BR-B Goblin Burn": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4188,
+    1142,
+    3864,
+    1565,
+    2254,
+    1227,
+    848,
+    1368,
+    1626,
+    4417,
+    804,
+    1087,
+    897,
+    1133,
+    1437,
+    1242
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X W1 Ninjas more removal": 11,
+    "Opp GW Go Big": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3757,
+    1384,
+    1492,
+    985,
+    837,
+    2917,
+    558,
+    1542,
+    2460,
+    751,
+    560,
+    1861,
+    1021,
+    927,
+    906,
+    846
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X W1 Ninjas more removal": 10,
+    "Opp RW Rohan Aggro": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5289,
+    2082,
+    916,
+    2153,
+    1984,
+    827,
+    1169,
+    698,
+    1515,
+    596,
+    903,
+    910,
+    947,
+    3590,
+    825,
+    1103
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W1 Ninjas more removal",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X W1 Ninjas more removal": 6,
+    "Opp UB Ring Control": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3264,
+    1647,
+    2112,
+    2896,
+    3960,
+    1610,
+    2312,
+    1239,
+    1362,
+    1264,
+    1592,
+    1552,
+    826,
+    1956,
+    1008,
+    4157
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Allies",
+   "wins": {
+    "X W2 Ninjas bigger threats": 3,
+    "CUR Allies": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5011,
+    1519,
+    710,
+    1506,
+    839,
+    6204,
+    1476,
+    1789,
+    668,
+    2854,
+    1753,
+    1309,
+    4037,
+    759,
+    1412,
+    689
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X W2 Ninjas bigger threats": 4,
+    "CUR Dwarves": 12
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3552,
+    1154,
+    2585,
+    1673,
+    2656,
+    946,
+    574,
+    1252,
+    1176,
+    562,
+    1079,
+    804,
+    1368,
+    1074,
+    771,
+    614
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Elves",
+   "wins": {
+    "X W2 Ninjas bigger threats": 7,
+    "CUR Elves": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3200,
+    3267,
+    1321,
+    2051,
+    1017,
+    1499,
+    900,
+    2599,
+    2292,
+    1631,
+    1009,
+    616,
+    840,
+    3162,
+    1223,
+    935
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Goblins",
+   "wins": {
+    "X W2 Ninjas bigger threats": 5,
+    "CUR Goblins": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3267,
+    2314,
+    2589,
+    2414,
+    1539,
+    2633,
+    2009,
+    4388,
+    2480,
+    1456,
+    1138,
+    785,
+    1316,
+    3227,
+    789,
+    1089
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Humans",
+   "wins": {
+    "X W2 Ninjas bigger threats": 6,
+    "CUR Humans": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4823,
+    1621,
+    1859,
+    4575,
+    1499,
+    828,
+    1688,
+    2041,
+    997,
+    918,
+    1246,
+    973,
+    765,
+    946,
+    1219,
+    1676
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Otters",
+   "wins": {
+    "X W2 Ninjas bigger threats": 11,
+    "CUR Otters": 5
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3305,
+    1216,
+    2361,
+    1934,
+    1958,
+    1661,
+    1987,
+    2692,
+    1214,
+    1147,
+    1154,
+    1025,
+    848,
+    1544,
+    588,
+    1597
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X W2 Ninjas bigger threats": 3,
+    "CUR Rabbits": 13
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4200,
+    2205,
+    2828,
+    1554,
+    2203,
+    718,
+    3162,
+    2843,
+    1239,
+    549,
+    1536,
+    1822,
+    642,
+    4988,
+    2705,
+    1102
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "CUR Wolves",
+   "wins": {
+    "X W2 Ninjas bigger threats": 8,
+    "CUR Wolves": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3825,
+    963,
+    1053,
+    2849,
+    1465,
+    3297,
+    1758,
+    2428,
+    1096,
+    1195,
+    1994,
+    1080,
+    1225,
+    1705,
+    533,
+    915
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X W2 Ninjas bigger threats": 5,
+    "Opp BG-B Aggro Pests": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4536,
+    3699,
+    2451,
+    1581,
+    2427,
+    1805,
+    1461,
+    1570,
+    1281,
+    1265,
+    831,
+    884,
+    6667,
+    892,
+    896,
+    1867
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X W2 Ninjas bigger threats": 10,
+    "Opp BR-B Goblin Burn": 6
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7246,
+    3757,
+    2124,
+    1210,
+    1713,
+    1994,
+    2533,
+    1252,
+    1885,
+    3467,
+    1541,
+    636,
+    2067,
+    912,
+    1682,
+    4447
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X W2 Ninjas bigger threats": 12,
+    "Opp GW Go Big": 4
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4111,
+    7646,
+    1557,
+    1263,
+    1476,
+    3613,
+    948,
+    1320,
+    562,
+    2234,
+    688,
+    2554,
+    1359,
+    1165,
+    2398,
+    4700
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X W2 Ninjas bigger threats": 14,
+    "Opp RW Rohan Aggro": 2
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3938,
+    3127,
+    3812,
+    1058,
+    939,
+    967,
+    729,
+    1332,
+    856,
+    942,
+    1462,
+    851,
+    719,
+    921,
+    951,
+    862
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W2 Ninjas bigger threats",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X W2 Ninjas bigger threats": 8,
+    "Opp UB Ring Control": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2591,
+    2084,
+    1022,
+    726,
+    2426,
+    548,
+    919,
+    2700,
+    1681,
+    543,
+    1099,
+    742,
+    662,
+    805,
+    525,
+    1091
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Allies",
+   "wins": {
+    "X W3 Ninjas both": 5,
+    "CUR Allies": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3760,
+    1401,
+    2719,
+    1568,
+    1039,
+    2057,
+    4493,
+    1403,
+    1858,
+    10859,
+    883,
+    630,
+    1029,
+    1993,
+    803,
+    1734
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Dwarves",
+   "wins": {
+    "X W3 Ninjas both": 7,
+    "CUR Dwarves": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3366,
+    3976,
+    862,
+    1640,
+    738,
+    867,
+    737,
+    1041,
+    1411,
+    625,
+    831,
+    5558,
+    1353,
+    1034,
+    1465,
+    1343
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Elves",
+   "wins": {
+    "X W3 Ninjas both": 6,
+    "CUR Elves": 10
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4744,
+    2196,
+    4089,
+    5874,
+    2102,
+    2939,
+    1108,
+    960,
+    1481,
+    497,
+    2284,
+    4603,
+    606,
+    753,
+    1720,
+    860
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Goblins",
+   "wins": {
+    "X W3 Ninjas both": 9,
+    "CUR Goblins": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6237,
+    2259,
+    2426,
+    1282,
+    1282,
+    2796,
+    1092,
+    2848,
+    1532,
+    1291,
+    5712,
+    1105,
+    1115,
+    873,
+    1264,
+    963
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Humans",
+   "wins": {
+    "X W3 Ninjas both": 9,
+    "CUR Humans": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    5528,
+    3823,
+    3085,
+    4487,
+    1489,
+    1760,
+    2536,
+    5503,
+    1822,
+    2431,
+    5472,
+    2520,
+    1634,
+    3006,
+    1240,
+    1348
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Otters",
+   "wins": {
+    "X W3 Ninjas both": 8,
+    "CUR Otters": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    7882,
+    1938,
+    1281,
+    1530,
+    2680,
+    3002,
+    1943,
+    842,
+    2523,
+    1440,
+    1172,
+    1293,
+    1251,
+    1104,
+    1630,
+    709
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Rabbits",
+   "wins": {
+    "X W3 Ninjas both": 5,
+    "CUR Rabbits": 11
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    15079,
+    1379,
+    3660,
+    1887,
+    1228,
+    1352,
+    1532,
+    1914,
+    2396,
+    1105,
+    1787,
+    2448,
+    2575,
+    908,
+    1278,
+    1784
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "CUR Wolves",
+   "wins": {
+    "X W3 Ninjas both": 8,
+    "CUR Wolves": 8
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2810,
+    1680,
+    1129,
+    1294,
+    1407,
+    675,
+    1161,
+    1988,
+    696,
+    1325,
+    359,
+    2024,
+    871,
+    663,
+    1157,
+    1533
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "X W3 Ninjas both": 7,
+    "Opp BG-B Aggro Pests": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    6468,
+    1910,
+    1846,
+    1028,
+    1383,
+    2271,
+    4983,
+    2200,
+    1716,
+    1285,
+    738,
+    2009,
+    1373,
+    2912,
+    1506,
+    1413
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "X W3 Ninjas both": 9,
+    "Opp BR-B Goblin Burn": 7
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    3425,
+    769,
+    2095,
+    2144,
+    811,
+    1552,
+    1948,
+    954,
+    1387,
+    1865,
+    1197,
+    693,
+    1211,
+    524,
+    813,
+    1053
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "X W3 Ninjas both": 13,
+    "Opp GW Go Big": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    1828,
+    789,
+    1207,
+    2164,
+    713,
+    505,
+    1474,
+    441,
+    466,
+    27954,
+    608,
+    818,
+    535,
+    1701,
+    1102,
+    642
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "X W3 Ninjas both": 13,
+    "Opp RW Rohan Aggro": 3
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    2437,
+    1088,
+    943,
+    849,
+    1731,
+    897,
+    1872,
+    1510,
+    1681,
+    946,
+    680,
+    707,
+    903,
+    469,
+    747,
+    1815
+   ],
+   "errors": 0
+  },
+  {
+   "a": "X W3 Ninjas both",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "X W3 Ninjas both": 7,
+    "Opp UB Ring Control": 9
+   },
+   "draws": 0,
+   "games": 16,
+   "ms": [
+    4082,
+    2523,
+    2081,
+    1871,
+    1229,
+    1043,
+    1775,
+    1685,
+    902,
+    647,
+    574,
+    1552,
+    766,
+    449,
+    1225,
+    714
+   ],
+   "errors": 0
+  },
   {
    "a": "TMT Ninjas WB",
    "b": "CUR Allies",
@@ -343396,14 +345658,14 @@
   "Black-Green Wolves (Upgrade)": 0.452,
   "Black-Red Goblins": 0.502127659574468,
   "Black-Red Goblins (Test)": 0.43333333333333335,
-  "CUR Allies": 0.546875,
-  "CUR Dwarves": 0.6359724612736661,
-  "CUR Elves": 0.49225473321858865,
-  "CUR Goblins": 0.4440619621342513,
-  "CUR Humans": 0.4414802065404475,
-  "CUR Otters": 0.4375,
-  "CUR Rabbits": 0.75,
-  "CUR Wolves": 0.6230636833046471,
+  "CUR Allies": 0.5823863636363636,
+  "CUR Dwarves": 0.643879173290938,
+  "CUR Elves": 0.5007949125596184,
+  "CUR Goblins": 0.45151033386327505,
+  "CUR Humans": 0.4451510333863275,
+  "CUR Otters": 0.4732142857142857,
+  "CUR Rabbits": 0.7232142857142857,
+  "CUR Wolves": 0.6263910969793323,
   "Dwarves LTR1 Flowering+Anduril": 0.8333333333333334,
   "Dwarves LTR2 Smite": 0.75,
   "Dwarves LTR3 Eowyn+Gloin": 0.6666666666666666,
@@ -343421,15 +345683,18 @@
   "NOW Otters": 0.31794871794871793,
   "NOW Rabbits": 0.6576923076923077,
   "NOW Wolves": 0.6342592592592593,
-  "Opp BG-B Aggro Pests": 0.429338578152969,
-  "Opp BR-B Goblin Burn": 0.3667904181030673,
-  "Opp GW Go Big": 0.2537450537026569,
-  "Opp RW Rohan Aggro": 0.3097088750706614,
-  "Opp UB Ring Control": 0.35154478458049887,
+  "Opp BG-B Aggro Pests": 0.4296645864114495,
+  "Opp BR-B Goblin Burn": 0.36680779747728676,
+  "Opp GW Go Big": 0.2537900056148231,
+  "Opp RW Rohan Aggro": 0.3092363840539023,
+  "Opp UB Ring Control": 0.3524774774774775,
   "Red-White Dwarves": 0.6253968253968254,
   "Red-White Dwarves (Test)": 0.6666666666666666,
   "Red-White Dwarves (Upgrade)": 0.616,
+  "TMT Alliance RW": 0.5913461538461539,
+  "TMT Mutants BG": 0.38461538461538464,
   "TMT Ninjas WB": 0.47115384615384615,
+  "TMT Robots UR": 0.46634615384615385,
   "White-Blue Humans": 0.23855218855218854,
   "White-Blue Humans (Test)": 0.38333333333333336,
   "Wolves LTR1 Bite+WK+Willow": 0.6833333333333333,
@@ -343878,14 +346143,17 @@
   "X W0 base": 0.712,
   "X W0c": 0.6925,
   "X W1 Dw EowynLady": 0.685,
+  "X W1 Ninjas more removal": 0.4182692307692308,
   "X W1 WitchKing": 0.67,
   "X W10 Legolas": 0.6533333333333333,
   "X W11 FeedSwarm": 0.7133333333333334,
   "X W12 BeastWithin": 0.67,
   "X W2 2GftT": 0.6833333333333333,
   "X W2 Dw StingGD": 0.7316666666666667,
+  "X W2 Ninjas bigger threats": 0.46153846153846156,
   "X W3 2Bite": 0.6466666666666666,
   "X W3 Gob BattleScarred": 0.54,
+  "X W3 Ninjas both": 0.5096153846153846,
   "X W4 ChiefWilds": 0.6666666666666666,
   "X W4 Gob 2BattleScarred": 0.5833333333333334,
   "X W5 El Haldir": 0.5316666666666666,
