@@ -1,6 +1,227 @@
 {
- "updated": "2026-12-20 17:48 UTC",
+ "updated": "2026-12-21 12:13 UTC",
  "matchups": [
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Allies",
+   "wins": {
+    "TMT Ninjas WB": 0,
+    "CUR Allies": 4
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    4197,
+    18997,
+    2227,
+    2249
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Dwarves",
+   "wins": {
+    "TMT Ninjas WB": 1,
+    "CUR Dwarves": 3
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    2400,
+    2528,
+    2046,
+    507
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Elves",
+   "wins": {
+    "TMT Ninjas WB": 1,
+    "CUR Elves": 3
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    5018,
+    8047,
+    1434,
+    1642
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Goblins",
+   "wins": {
+    "TMT Ninjas WB": 2,
+    "CUR Goblins": 2
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    2864,
+    2060,
+    2115,
+    1055
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Humans",
+   "wins": {
+    "TMT Ninjas WB": 3,
+    "CUR Humans": 1
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    7229,
+    1283,
+    3442,
+    2018
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Otters",
+   "wins": {
+    "TMT Ninjas WB": 2,
+    "CUR Otters": 2
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    6888,
+    4427,
+    1273,
+    1134
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Rabbits",
+   "wins": {
+    "TMT Ninjas WB": 1,
+    "CUR Rabbits": 3
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    12151,
+    1641,
+    1910,
+    1832
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "CUR Wolves",
+   "wins": {
+    "TMT Ninjas WB": 2,
+    "CUR Wolves": 2
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    2202,
+    1106,
+    2870,
+    1330
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "Opp BG-B Aggro Pests",
+   "wins": {
+    "TMT Ninjas WB": 1,
+    "Opp BG-B Aggro Pests": 3
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    3790,
+    2097,
+    681,
+    1270
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "Opp BR-B Goblin Burn",
+   "wins": {
+    "TMT Ninjas WB": 3,
+    "Opp BR-B Goblin Burn": 1
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    4596,
+    2252,
+    2162,
+    1926
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "Opp GW Go Big",
+   "wins": {
+    "TMT Ninjas WB": 4,
+    "Opp GW Go Big": 0
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    3551,
+    1285,
+    6181,
+    847
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "Opp RW Rohan Aggro",
+   "wins": {
+    "TMT Ninjas WB": 4,
+    "Opp RW Rohan Aggro": 0
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    4639,
+    1839,
+    3252,
+    1526
+   ],
+   "errors": 0
+  },
+  {
+   "a": "TMT Ninjas WB",
+   "b": "Opp UB Ring Control",
+   "wins": {
+    "TMT Ninjas WB": 1,
+    "Opp UB Ring Control": 3
+   },
+   "draws": 0,
+   "games": 4,
+   "ms": [
+    3694,
+    1950,
+    1150,
+    1345
+   ],
+   "errors": 0
+  },
   {
    "a": "X B0 Rabbits now",
    "b": "CUR Allies",
@@ -343019,12 +343240,14 @@
   "Black-Green Wolves (Upgrade)": 0.452,
   "Black-Red Goblins": 0.502127659574468,
   "Black-Red Goblins (Test)": 0.43333333333333335,
-  "CUR Allies": 0.5333333333333333,
-  "CUR Dwarves": 0.6352530541012217,
-  "CUR Elves": 0.4886561954624782,
-  "CUR Goblins": 0.44415357766143104,
-  "CUR Humans": 0.4397905759162304,
-  "CUR Wolves": 0.6221640488656196,
+  "CUR Allies": 0.5409836065573771,
+  "CUR Dwarves": 0.6356521739130435,
+  "CUR Elves": 0.4895652173913044,
+  "CUR Goblins": 0.4443478260869565,
+  "CUR Humans": 0.4391304347826087,
+  "CUR Otters": 0.5,
+  "CUR Rabbits": 0.75,
+  "CUR Wolves": 0.6217391304347826,
   "Dwarves LTR1 Flowering+Anduril": 0.8333333333333334,
   "Dwarves LTR2 Smite": 0.75,
   "Dwarves LTR3 Eowyn+Gloin": 0.6666666666666666,
@@ -343042,14 +343265,15 @@
   "NOW Otters": 0.31794871794871793,
   "NOW Rabbits": 0.6576923076923077,
   "NOW Wolves": 0.6342592592592593,
-  "Opp BG-B Aggro Pests": 0.42935779816513764,
-  "Opp BR-B Goblin Burn": 0.36676540808205854,
-  "Opp GW Go Big": 0.25353706847764573,
-  "Opp RW Rohan Aggro": 0.30998868138087154,
-  "Opp UB Ring Control": 0.3513762769580023,
+  "Opp BG-B Aggro Pests": 0.4293861491191229,
+  "Opp BR-B Goblin Burn": 0.3667550839964633,
+  "Opp GW Go Big": 0.25346534653465347,
+  "Opp RW Rohan Aggro": 0.3099009900990099,
+  "Opp UB Ring Control": 0.35148936170212763,
   "Red-White Dwarves": 0.6253968253968254,
   "Red-White Dwarves (Test)": 0.6666666666666666,
   "Red-White Dwarves (Upgrade)": 0.616,
+  "TMT Ninjas WB": 0.4807692307692308,
   "White-Blue Humans": 0.23855218855218854,
   "White-Blue Humans (Test)": 0.38333333333333336,
   "Wolves LTR1 Bite+WK+Willow": 0.6833333333333333,
