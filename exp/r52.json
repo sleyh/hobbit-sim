@@ -1,0 +1,16 @@
+{"X TB2 New white+Raph":[
+ {"name":"TC1 RaphMikey x1","cut":{"Old Hob, Alleycat Blues":1},"add":{"Raph & Mikey, Troublemakers|TMT":1}},
+ {"name":"TC2 RaphMikey x2","cut":{"Old Hob, Alleycat Blues":1,"Skateboard":1},"add":{"Raph & Mikey, Troublemakers|TMT":2}},
+ {"name":"TC3 23 lands","cut":{"Skateboard":1},"add":{"Mountain|BLB":1}},
+ {"name":"TC4 Traag Henchbots","cut":{"Hard-Won Jitte":1,"Skateboard":1},"add":{"Henchbots|TMT":1,"General Traag, Heart of Stone|TMT":1}},
+ {"name":"TC5 No Triceraton","cut":{"Triceraton Commander":1,"Old Hob, Alleycat Blues":1},"add":{"Jennika, Bad Apple Big Sister|TMT":2}}
+],
+"TMT Ninjas WB":[
+ {"name":"WB2 Ninjas new","cut":{"Leonardo, Leader in Blue":2,"Foot Mystic":1,"Stomped by the Foot":1,"Uneasy Alliance":1,"Anchovy & Banana Pizza":1,"Karai's Technique":1},"add":{"Ninja Teen|TMT":2,"Leonardo, Sewer Samurai|TMT":1,"Shark Shredder, Killer Clone|TMT":1,"Splinter's Technique|TMT":1,"Triceraton Commander|TMT":1,"Madame Null, Power Broker|TMT":1}}
+],
+"TMT Robots UR":[
+ {"name":"UR2 Robots new","cut":{"Nobody":2,"Utrom Scientists":2,"Brilliance Unleashed":1,"Return to the Sewers":1,"Mouser Attack!":1},"add":{"Ravenous Robots|TMT":1,"Chrome Dome|TMT":2,"Donatello, Mutant Mechanic|TMT":1,"Don & Raph, Hard Science|TMT":2,"Improvised Arsenal|TMT":1}}
+],
+"TMT Mutants BG":[
+ {"name":"BG2 Mutants new","cut":{"Putrid Pals":2,"Squirrelanoids":2,"Tainted Treats":1,"Guac & Marshmallow Pizza":1},"add":{"Michelangelo, Weirdness to 11|TMT":1,"Leatherhead, Swamp Stalker|TMT":2,"Mutagen Man, Living Ooze|TMT":1,"South Wind Avatar|TMT":1,"Madame Null, Power Broker|TMT":1}}
+]}
