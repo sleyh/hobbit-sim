@@ -1,0 +1,10 @@
+{"X UR2 Robots new":[
+ {"name":"UR3 Spicy","cut":{"Mouser Mark III":1,"Henchbots":1},"add":{"Spicy Oatmeal Pizza|TMT":2}},
+ {"name":"UR4 Cams","cut":{"Mouser Mark III":3},"add":{"Sewer-veillance Cam|TMT":3}},
+ {"name":"UR5 Casey","cut":{"Mouser Attack!":1,"Improvised Arsenal":1,"Baxter Stockman":1},"add":{"Casey Jones, Jury-Rig Justiciar|TMT":3}},
+ {"name":"UR6 Cheese","cut":{"Mouser Mark III":3},"add":{"Omni-Cheese Pizza|TMT":3}},
+ {"name":"UR7 Cams+Spicy","cut":{"Mouser Mark III":3,"Henchbots":2},"add":{"Sewer-veillance Cam|TMT":3,"Spicy Oatmeal Pizza|TMT":2}},
+ {"name":"UR8 22 lands Cam","cut":{"Island":1},"add":{"Sewer-veillance Cam|TMT":1}},
+ {"name":"UR9 Stockman","cut":{"Henchbots":2},"add":{"Stockman, Mad Fly-entist|TMT":2}},
+ {"name":"UR10 Utrom","cut":{"Mouser Mark III":2},"add":{"Utrom Scientists|TMT":2}}
+]}
