@@ -1,0 +1,6 @@
+{"X F5 Settle+Jailer":[
+ {"name":"H1 Eowyn for Oin","cut":{"Óin the Brave":1},"add":{"Éowyn, Fearless Knight|LTR":1}},
+ {"name":"H2 Eowyn for Belladonna","cut":{"Belladonna Took":1},"add":{"Éowyn, Fearless Knight|LTR":1}},
+ {"name":"H3 Eowyn for Gandalf","cut":{"Gandalf, Spark Starter":1},"add":{"Éowyn, Fearless Knight|LTR":1}},
+ {"name":"H4 Eowyn+Merry","cut":{"Óin the Brave":1,"Belladonna Took":1},"add":{"Éowyn, Fearless Knight|LTR":1,"Merry, Esquire of Rohan|LTR":1}}
+]}
