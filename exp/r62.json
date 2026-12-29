@@ -1,0 +1,16 @@
+{"CUR Rabbits":[
+ {"name":"R1 Parting Gust","cut":{"Vigorbloom Charm":1},"add":{"Parting Gust|BLB":1}},
+ {"name":"R2 Driftgloom Coyote","cut":{"Eager Glyphmage":1},"add":{"Driftgloom Coyote|BLB":1}},
+ {"name":"R3 Hunters Talent","cut":{"Rabid Bite":1},"add":{"Hunter's Talent|BLB":1}},
+ {"name":"R4 Stocking the Pantry","cut":{"Spiritcall Enthusiast":1},"add":{"Stocking the Pantry|BLB":1}},
+ {"name":"R5 Gust+Coyote","cut":{"Vigorbloom Charm":1,"Eager Glyphmage":1},"add":{"Parting Gust|BLB":1,"Driftgloom Coyote|BLB":1}},
+ {"name":"R6 3rd Banishing Light","cut":{"Hop to It":1},"add":{"Banishing Light|BLB":1}}
+],
+"CUR Otters":[
+ {"name":"O1 Season of the Bold","cut":{"Visionary's Dance":1},"add":{"Season of the Bold|BLB":1}},
+ {"name":"O2 Conduct Electricity","cut":{"Tome Blast":1},"add":{"Conduct Electricity|BLB":1}},
+ {"name":"O3 Mockingbird","cut":{"Quick Study":1},"add":{"Mockingbird|BLB":1}},
+ {"name":"O4 Long River Lurker","cut":{"Heated Argument":1},"add":{"Long River Lurker|BLB":1}},
+ {"name":"O5 Take Out the Trash","cut":{"Tome Blast":1},"add":{"Take Out the Trash|BLB":1}},
+ {"name":"O6 2x Stormcatch Mentor","cut":{"Quick Study":1,"Visionary's Dance":1},"add":{"Stormcatch Mentor|BLB":2}}
+]}
